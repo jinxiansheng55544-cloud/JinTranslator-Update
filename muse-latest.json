@@ -1,12 +1,12 @@
 {
   "app": "JinTranslatorMuse",
-  "versionCode": 20,
-  "versionName": "20.0",
-  "apkUrl": "https://muse.ai/files/1614008131788216/1156412480734796/npwc35lshxtqye4n50d8xv3v/jin-translator-v20.apk",
+  "versionCode": 21,
+  "versionName": "21.0",
+  "apkUrl": "https://muse.ai/files/1614008131788216/1700033438421371/llfs940nbsw2xl00zahidyls/jin-translator-v21.apk",
   "apkUrls": [
-    "https://muse.ai/files/1614008131788216/1156412480734796/npwc35lshxtqye4n50d8xv3v/jin-translator-v20.apk"
+    "https://muse.ai/files/1614008131788216/1700033438421371/llfs940nbsw2xl00zahidyls/jin-translator-v21.apk"
   ],
-  "sha256": "7a68e751d4360f1d19ed169a56e627f9aa1da29c4c4b424904678569f1ee3c54",
+  "sha256": "56cfde69bede150f6aa2f18431cfd78503bd4d02c625ca04c234c550ee20b401",
   "forceUpdate": false,
-  "updateNotes": "小圆点换白背景美女；新增屏幕翻译，点小圆点菜单或主界面按钮，识屏幕英文译中文播报；界面变漂亮；去掉故障记录按钮。"
+  "updateNotes": "新增俄语、法语、葡萄牙语、日语、德语、西班牙语、韩语等13种语言译中文播报，点翻译语言选；界面标明永久免费；换新图标。其他语言第一次用要下载识别包，只下一次。"
 }
