@@ -1,19 +1,19 @@
 {
   "app": "JinTranslatorMuse",
-  "versionCode": 24,
-  "versionName": "24.0",
-  "apkUrl": "https://muse.ai/files/1614008131788216/1211372214881595/lwas4qgv0l3h5329y338qrdt/jin-translator-v24.apk",
+  "versionCode": 25,
+  "versionName": "25.0",
+  "apkUrl": "https://muse.ai/files/1614008131788216/1831111154662232/la9nykyin8wekirsr8j36yp0/jin-translator-v25.apk",
   "apkUrls": [
-    "https://muse.ai/files/1614008131788216/1211372214881595/lwas4qgv0l3h5329y338qrdt/jin-translator-v24.apk"
+    "https://muse.ai/files/1614008131788216/1831111154662232/la9nykyin8wekirsr8j36yp0/jin-translator-v25.apk"
   ],
   "apkChunks": {
-    "dir": "apk-chunks-v24",
+    "dir": "apk-chunks-v25",
     "count": 9,
     "chunkSize": 1000000,
-    "total": 8559880,
-    "size": 6419908
+    "total": 8543496,
+    "size": 6407620
   },
-  "sha256": "e7fce6aed296761f14e23dcc52144791819c96b9e1ea8eb32bfc42fece448d59",
+  "sha256": "3740ddba19f6ff23e456a4dc508a3b0b62fca6533c2d43af7bd432338436b6d2",
   "forceUpdate": false,
-  "updateNotes": "英语识别包下载改走国内镜像了，快很多。升到这一版后，点开始翻译下识别包走国内镜像，慢了还会自动换地址。设置不丢。"
+  "updateNotes": "换新图标了：EN中文蓝色地球。设置不丢。"
 }
