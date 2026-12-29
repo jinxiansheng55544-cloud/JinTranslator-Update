@@ -1,9 +1,9 @@
 {
   "app": "JinTranslator",
-  "versionCode": 70,
-  "versionName": "1.0.0-alpha.61",
-  "apkUrl": "https://github.com/jinxiansheng55544-cloud/ccmv/releases/download/v1.0.0-alpha.61/app-debug.apk",
-  "sha256": "ccb977fdf199ee3fbc6dd3b2269b3e97ab5b2badc749a7947dc3580c3d9015cb",
+  "versionCode": 71,
+  "versionName": "1.0.0-alpha.62",
+  "apkUrl": "https://github.com/jinxiansheng55544-cloud/ccmv/releases/download/v1.0.0-alpha.62/app-debug.apk",
+  "sha256": "442ba10a3acf53d782793932c5a0161a8ae3eb29211cdb03a234fa4e98c6844d",
   "forceUpdate": false,
-  "updateNotes": "新增微软晓晓神经网络中文语音选项；未配置语音密钥时自动使用手机系统中文语音。"
+  "updateNotes": "新增约60MB的离线中文神经网络小雅语音模型下载。安装模型后优先使用本地自然中文语音，无需微软语音密钥；模型下载后可离线播报，失败时自动切回手机系统语音。"
 }
