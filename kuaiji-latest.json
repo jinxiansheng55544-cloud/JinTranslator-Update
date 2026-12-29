@@ -1,19 +1,19 @@
 {
   "app": "JinKuaiJi",
-  "versionCode": 12,
-  "versionName": "12.0",
-  "apkUrl": "https://muse.ai/files/1614008131788216/1484877949867498/6lr3f2q36t89sd0ghjshicsj/jin-kuaiji-v12.apk",
+  "versionCode": 13,
+  "versionName": "13.0",
+  "apkUrl": "https://muse.ai/files/1614008131788216/3110569792608956/0xdoteoulpo08iiu868e3el3/jin-kuaiji-v13.apk",
   "apkChunks": {
-    "dir": "kuaiji-chunks-v12",
+    "dir": "kuaiji-chunks-v13",
     "count": 10,
     "chunkSize": 1000000,
     "total": 9346244,
     "size": 7009682
   },
-  "sha256": "f3a7d7a4afeae169f394c654760567a5ed21d98e461dbabe32f7347fb6de55ed",
+  "sha256": "302b52dcf5297ba40ebf1d92d27b01f0a9289061074faf16f2d518bbb4ca32d4",
   "forceUpdate": false,
-  "updateNotes": "点客户名字就在原位置展开，不跳回顶部；含v11的手动录入在上、底部字一样大、顶部白色、全部长按删。账不丢。",
+  "updateNotes": "修升级下错版：提示几版就下几版，下完先验版本号对了才装。含v12全部改动，账不丢。",
   "apkUrls": [
-    "https://muse.ai/files/1614008131788216/1484877949867498/6lr3f2q36t89sd0ghjshicsj/jin-kuaiji-v12.apk"
+    "https://muse.ai/files/1614008131788216/3110569792608956/0xdoteoulpo08iiu868e3el3/jin-kuaiji-v13.apk"
   ]
 }
