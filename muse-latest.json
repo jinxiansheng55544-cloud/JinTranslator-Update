@@ -1,17 +1,17 @@
 {
   "app": "JinTranslatorMuse",
-  "versionCode": 34,
-  "versionName": "34.0",
+  "versionCode": 36,
+  "versionName": "36.0",
   "apkUrl": "",
   "apkChunks": {
-    "dir": "apk-chunks-v34",
+    "dir": "apk-chunks-v36",
     "count": 9,
     "chunkSize": 1000000,
     "total": 8554416,
     "size": 6415812
   },
-  "sha256": "612908f76d6f3ee030fb4d4ee1c87b1384557f5b5a503c36ee1f0f88f79db661",
+  "sha256": "fcb5693f0b327d916593846ce8b7be6878d9a53377ee970faa6e23a5031194ea",
   "forceUpdate": false,
-  "updateNotes": "点开始同意后应用自动隐藏，屏幕上只留小圆圈。设置不丢。",
+  "updateNotes": "语言包合成一个按钮点开选自动或手动；小圆圈女人不张嘴，镜头拉远。设置不丢。",
   "apkUrls": []
 }
