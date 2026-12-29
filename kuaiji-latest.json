@@ -1,29 +1,29 @@
 {
   "app": "JinKuaiJi",
-  "versionCode": 39,
-  "versionName": "39.0",
+  "versionCode": 40,
+  "versionName": "40.0",
   "apkUrl": "",
   "apkChunks": {
-    "dir": "kuaiji-chunks-v39",
+    "dir": "kuaiji-chunks-v40",
     "count": 10,
     "chunkSize": 1000000,
     "total": 9373552,
     "size": 7030162,
     "chunkSha256": [
-      "8bcb1a7dcce395be51af7d5e252b7ae5696456fe2b8a8807ba859f6c12b83a38",
-      "0e901e6f904c62c661332ef857bcce4f93dc536c059a604620e33a47686ba84a",
-      "d437f847aca014873a830b610e9af27f9a7dd0b88c1390e382c7b62c7a0113bf",
-      "469f1a0c223fb116208828df81dacd4b32455141c028687bf18d38afc20000c2",
-      "67f8dc37a478959517b5fac739856203d5870bffe601f82fcc6a85259bf86c8c",
-      "bb550cfa372ebe87ba751ce1f070ce4cff4ad8b4387e4198b272ea7263bc9e35",
-      "6fcefd3db408d529d6969437ff22f4731be744bf58fc5c4d91f5d85695c4d159",
-      "620659f4ebfd517112333ad0df962cb1f5e091e53493375468b7fd7026e76930",
-      "de91ec99f36e03551705349e87bf50dd63fad46e9f39add2a4973f365d9d668e",
-      "ed5664b29ce7272dbf0e8210cd1f600f56ae878600aaed0663747f3d66cdc749"
+      "82f52281ac8304724ef569733b21ade9c135b7896724ee77675702861ef88df4",
+      "e5f85e416f023003693fe858f29d3dd19ee4b0d165ae704c893893792e730216",
+      "fadd91420db9509f00700a3519fb92e6f203004b90c2f1ee5cc25ace5b70f174",
+      "23379000214488e1ea9d2cabace4fab1631f2a4511166ba1fb5a610444de4f9d",
+      "927ae8aafa82e2c2c159178bf38436300c357806e6b40e54edcbc0329ed2928e",
+      "11cd16d4cc84c59ef90aa90303d16e84e7789ae78aa07906b29917c9da2b63c6",
+      "670647f45a73d8a7ecdabffa33dda58fe83dc1d0cd0be94c14981f3a5153c690",
+      "5b510864a61fccba02f7011ea936fad5bb92dea9795d62fcfca6cd1079441ee9",
+      "873f12de93ec0cc481f8cd4f2c83b155ee5164ab986018450019c4ca7b94adfd",
+      "67798056cdd97a7bdad95284bc5dffd40cc636f816effda5980658a0a5ff95c9"
     ]
   },
-  "sha256": "a35e9cfd01dd7d6d706a54061d2cee42436e4dc4714be3d5b659a1422abaecfc",
+  "sha256": "c2900b95f0ae45a8293e2693b864bed8a050851d0278a32f8cb54886a3c804a7",
   "forceUpdate": false,
-  "updateNotes": "账保护：空账绝不覆盖，本地双份备份，本地空时打开自动从同步恢复账；统计客户名全显示。账不丢。",
+  "updateNotes": "待核对卡片文字横排整齐；拍照识别改中文优先、照片更清楚，认不清提示重拍或手填，不再弹乱码。账不丢，空账不覆盖。",
   "apkUrls": []
 }
