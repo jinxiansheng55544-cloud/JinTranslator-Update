@@ -1,19 +1,19 @@
 {
   "app": "JinTranslatorMuse",
-  "versionCode": 30,
-  "versionName": "30.0",
-  "apkUrl": "https://muse.ai/files/1614008131788216/1579550960668782/vv8tu8hzjio818o3nnodlo1c/jin-translator-v30.apk",
+  "versionCode": 31,
+  "versionName": "31.0",
+  "apkUrl": "https://muse.ai/files/1614008131788216/1696867725553301/35ya1x1cjy1j4fxe0m4l2532/jin-translator-v31.apk",
   "apkChunks": {
-    "dir": "apk-chunks-v30",
+    "dir": "apk-chunks-v31",
     "count": 9,
     "chunkSize": 1000000,
     "total": 8554416,
     "size": 6415812
   },
-  "sha256": "a932ab1eaf6d694f85d2dda4eb29bf252d893e88c52bad6ce3dffcd095fb2efb",
+  "sha256": "45c3e4e538a3c08632ac95f62220401945dde603615628531daa26c5983ddf00",
   "forceUpdate": false,
   "updateNotes": "升级下载提速：8线分镜像一起下，检查更新也快了。设置不丢。",
   "apkUrls": [
-    "https://muse.ai/files/1614008131788216/1579550960668782/vv8tu8hzjio818o3nnodlo1c/jin-translator-v30.apk"
+    "https://muse.ai/files/1614008131788216/1696867725553301/35ya1x1cjy1j4fxe0m4l2532/jin-translator-v31.apk"
   ]
 }
