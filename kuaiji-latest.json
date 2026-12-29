@@ -1,0 +1,19 @@
+{
+  "app": "JinKuaiJi",
+  "versionCode": 2,
+  "versionName": "2.0",
+  "apkUrl": "https://muse.ai/files/1614008131788216/1761959699058988/6zwaoow4lvjrjmfoq0va5zb4/jin-kuaiji-v2.apk",
+  "apkUrls": [
+    "https://muse.ai/files/1614008131788216/1761959699058988/6zwaoow4lvjrjmfoq0va5zb4/jin-kuaiji-v2.apk"
+  ],
+  "apkChunks": {
+    "dir": "kuaiji-chunks-v2",
+    "count": 14,
+    "chunkSize": 1000000,
+    "total": 13240700,
+    "size": 9930524
+  },
+  "sha256": "28dda445284ddafa0b1ec1c5f3a181cc9e6f0aebcb373fe32e2b4714a35a91a5",
+  "forceUpdate": false,
+  "updateNotes": "加上在线更新：备份页点检查更新升级。账不丢。"
+}
