@@ -1,19 +1,19 @@
 {
   "app": "JinKuaiJi",
-  "versionCode": 5,
-  "versionName": "5.0",
-  "apkUrl": "https://muse.ai/files/1614008131788216/1210024848636385/veuuub33v38wkjq0qd5gq55i/jin-kuaiji-v5.apk",
+  "versionCode": 6,
+  "versionName": "6.0",
+  "apkUrl": "https://muse.ai/files/1614008131788216/4719931451571523/cgcp2um4r4sid484jezt9h8j/jin-kuaiji-v6.apk",
   "apkUrls": [
-    "https://muse.ai/files/1614008131788216/1210024848636385/veuuub33v38wkjq0qd5gq55i/jin-kuaiji-v5.apk"
+    "https://muse.ai/files/1614008131788216/4719931451571523/cgcp2um4r4sid484jezt9h8j/jin-kuaiji-v6.apk"
   ],
   "apkChunks": {
-    "dir": "kuaiji-chunks-v5",
+    "dir": "kuaiji-chunks-v6",
     "count": 14,
     "chunkSize": 1000000,
-    "total": 13240700,
-    "size": 9930524
+    "total": 13251624,
+    "size": 9938716
   },
-  "sha256": "3b905e3bc452c3516e8bde4b0718a6e5b153bc5cb06ff5f88cc27bd545a27c8d",
+  "sha256": "6ff0f963305743369981a4a07bcac52f1dac4eb38ec8dd282d3b5845e50fad30",
   "forceUpdate": false,
-  "updateNotes": "档案长按名字删除，收款长按记录删除，不再有红色删除按钮；录入页点手动录入才出填单框；统计放底部中间大字。账不丢。"
+  "updateNotes": "互联同步：备份页填一次同步码，以后每次记账自动加密同步给 Muse，Muse 直接看账，不用导出发送备份。账不丢。"
 }
