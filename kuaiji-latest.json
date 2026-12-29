@@ -1,29 +1,29 @@
 {
   "app": "JinKuaiJi",
-  "versionCode": 27,
-  "versionName": "27.0",
+  "versionCode": 28,
+  "versionName": "28.0",
   "apkUrl": "",
   "apkChunks": {
-    "dir": "kuaiji-chunks-v27",
+    "dir": "kuaiji-chunks-v28",
     "count": 10,
     "chunkSize": 1000000,
     "total": 9362628,
     "size": 7021970,
     "chunkSha256": [
-      "d9d64c57ad0d961df2c6b26add680c3455be3477a1cc7c191a206058c5a0918b",
-      "fe3fe69d86018ce48dea9c9c831043dc16e46697997338e45bb14f424f0de606",
-      "a688f93f6063ef98ff0502f756a5c3bb2d81e8b454cbdb1d65058e43f591c251",
-      "66581615e7c7a6fb16e05920afa5f276586acb766ac96d5fdb093bcef33140fc",
-      "4f54ad848cdbd06372467a5f97b4b03cb6995c4a094d14f184661e60b88230df",
-      "9d4582adb675e6f677426991a50373e3ba3af0ca9c7a5239be9a44a95b0cf08e",
-      "e2d1d40d0d765a4256a5f03184712057cf8607f29dfd7cfe2c770d47efeb6d95",
-      "5242a3f2d6145f4d5576378e67673b3e8ebfe8db4443cbab81fccddfa8b341b4",
-      "1cb6b8fe2d749e20212134c224203b92d25e33000d7a12b2216d0980ebdf1326",
-      "dca2ae851b2b9f17c05a2b0b2b2cb5f1e2f979f7e30d05a08be4bcf273ad677a"
+      "ef562da82fb76312faeed9751504a5b1ca895e207d65083b93b3c4657a45eeff",
+      "d58f921852ad66c46cfb2d9c03d48ec3c5d250d7f37724e1d18f6f7c31fe0d49",
+      "f87162ab7ce7adb081e71b956bcb54529070d2851d8dd48124e22c3e84f4531c",
+      "9926bd8036017c4e8580cbdcfca1a830acd1016c95d1fef48d3127a0adf87220",
+      "fe73d006b31af29e7bef1745e3d06aeaad0c5230f6387932f542e3bcd93cc8ac",
+      "2e1fd06a6130e2da4a541539eaca1d27ab36229a1255f8709c6b6b9dc4cce5cf",
+      "bc537b16b6ec51ce1382a0a62b68de90ad148d86f8febf062f5ae635150b641f",
+      "3955eda9c1e9419b55f6ab57b49ae05b16d8c80d320d450f1dfe89d6971780a8",
+      "6751165a47ef519147df852c30831fcf5116002ff9a103e0c98f72def303741c",
+      "55dfa435d576e2d7d21611be8fd00ae54a31271569c93629b892b30cbc0cbbc9"
     ]
   },
-  "sha256": "eb84318932ac929517394120bcad1705436d706b47285079db870ef9fbce8d07",
+  "sha256": "603dc54fdcf20406951b75686b968b93c1e44566ab0297644c3a4267a2a64ec4",
   "forceUpdate": false,
-  "updateNotes": "明细页每个客户最后一张录入的单绿色大标记并置顶；标语改黑色，金培军钢笔字小一点。账不丢。",
+  "updateNotes": "最后一次录入字样改小，客户名字一行显示完整。账不丢。",
   "apkUrls": []
 }
