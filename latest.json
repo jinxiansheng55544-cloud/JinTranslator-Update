@@ -1,9 +1,9 @@
 {
   "app": "JinTranslator",
-  "versionCode": 41,
-  "versionName": "1.0.0-alpha.32",
-  "apkUrl": "",
-  "sha256": "",
+  "versionCode": 63,
+  "versionName": "1.0.0-alpha.54",
+  "apkUrl": "https://github.com/jinxiansheng55544-cloud/ccmv/releases/download/v1.0.0-alpha.54/app-debug.apk",
+  "sha256": "60bfbb9457b0d9787d09e5e80b0d7adb804f81c7bae2550010c85b9562d1390a",
   "forceUpdate": false,
-  "updateNotes": "更新发布通道正在配置中。当前没有可供应用内下载的新版本。"
+  "updateNotes": "接入微软在线翻译设置；配置微软翻译密钥后可使用在线翻译，未配置时使用本地翻译。保留英语语音识别及普通话语音播报。"
 }
