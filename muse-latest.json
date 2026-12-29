@@ -1,28 +1,28 @@
 {
   "app": "JinTranslatorMuse",
-  "versionCode": 37,
-  "versionName": "37.0",
+  "versionCode": 38,
+  "versionName": "38.0",
   "apkUrl": "",
   "apkChunks": {
-    "dir": "apk-chunks-v37",
+    "dir": "apk-chunks-v38",
     "count": 9,
     "chunkSize": 1000000,
-    "total": 8554416,
-    "size": 6415812,
+    "total": 8559880,
+    "size": 6419908,
     "chunkSha256": [
-      "804f4ec387a3ab2d986de1698934a1f7fd4a2a3906f12cd1a695bf77d3675bc9",
-      "aa82c40e964ca0f29c12d12235c6914a5b12b72ab6bcbc742b6fb0437484b19f",
-      "eec4a2d852929bc4f12bc3a3b4ed8a95d7d89cc3304c8534c38af85e742daf72",
-      "6a4bf7b1ddeffd14357aa53788cc7a3bb9d58966c0ed69582f61780be56876d0",
-      "aa82886ec00ace472b6c5e6c00fdb94714d12d43df7e5939755ae0906e3a658b",
-      "d9182a4d7965e8ec9a1f4365347496e4e7c2ffe0974cf284ed7988b428d5d974",
-      "a618e95556a95c5b9ac371ac60e8e3ad806a41fb3ab47de96db82d962b27ffe5",
-      "767f7726b0b8867f65ba4a75f4e2db1ebdeb9a2e28c7d8f62a32ce7d0fd9c009",
-      "f2e0efb5e7f203e292afb4d8f717174f4b058986b10e46c445854d45757bb11a"
+      "eab18dc99b1f5576a5b164b7748ec16116c1c9774584ff9706c7c522be4ede94",
+      "9ac4e07980e08652f32f7e6f8ec84b2240a780de83446449943bfbac72733ef2",
+      "aee0d18c140d1a40c74a3eadd8785c0189d708ba0c329682ae26dfecff45f13f",
+      "f2bd3476d06af4f452732a21751c6d6db4d691c595595ff5d5ddd32bac273487",
+      "c34e8f4f6ae96249980e184193cdef0e5bd21f047ed52a85c599c8426ac100de",
+      "81ca16be55c653ba8e2324808f87bbcf9ad6c30a0352e4ee36ccd2560ab1062f",
+      "fd628267b8e94c74ad9a3754de2f7652c6590419b59ba3f18cb24a83179d65ee",
+      "039d214e2040c8f288f8af1ac3b1476de80c6cf699e2e3ba12134bc085e27fa8",
+      "2aefce6e80c17d5e968f1512fe9a9c4b0d3a2e9e850cb4e1ba22dbe7f690a22e"
     ]
   },
-  "sha256": "e5a83facd143abb54ff52cbb33e97761cb378adf3bd44c15f483226d6163999f",
+  "sha256": "4a1dcacf81465082f2005647f69ebfc1dcabb4a3125b75b5b826006113a7f4c7",
   "forceUpdate": false,
-  "updateNotes": "彻底修升级串版：升级包每次换新名字，安装器不再拿旧包。设置不丢。",
+  "updateNotes": "翻译更连贯：整句翻译不硬切，句子按顺序播报不乱序，短句合并一口气播，语速自然。设置不丢。",
   "apkUrls": []
 }
