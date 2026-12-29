@@ -2,9 +2,11 @@
   "app": "JinTranslatorMuse",
   "versionCode": 17,
   "versionName": "17.0",
-  "apkUrl": "https://muse.ai/files/1614008131788216/1776620510723132/teeubj0owb33aof33m23t0yt/jin-translator-v17.apk",
-  "apkUrls": ["https://muse.ai/files/1614008131788216/1776620510723132/teeubj0owb33aof33m23t0yt/jin-translator-v17.apk"],
-  "sha256": "2168b111ce7271399b99e9a7c24e9d686fd2dc71a0f390a796413caa249c11d3",
+  "apkUrl": "https://muse.ai/files/1614008131788216/1205125522201375/3m4pgrqk4mtgcrnehfo5jg47/jin-translator-v17.apk",
+  "apkUrls": [
+    "https://muse.ai/files/1614008131788216/1205125522201375/3m4pgrqk4mtgcrnehfo5jg47/jin-translator-v17.apk"
+  ],
+  "sha256": "de44adda373a5ac86e8b8db2f5d1589db7bc8bc1935f532598fc2796b7be153b",
   "forceUpdate": false,
   "updateNotes": "检查更新改走国内镜像，不开VPN也能查更新升级。"
 }
