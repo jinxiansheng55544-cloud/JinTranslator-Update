@@ -1,19 +1,19 @@
 {
   "app": "JinKuaiJi",
-  "versionCode": 8,
-  "versionName": "8.0",
-  "apkUrl": "https://muse.ai/files/1614008131788216/2162725761077635/3km8xifu9oyh5ahlv156kbve/jin-kuaiji-v8.apk",
+  "versionCode": 9,
+  "versionName": "9.0",
+  "apkUrl": "https://muse.ai/files/1614008131788216/1535554961805231/3vzrxu6x6z9oavs5sgz0ojc5/jin-kuaiji-v9.apk",
   "apkChunks": {
-    "dir": "kuaiji-chunks-v8",
+    "dir": "kuaiji-chunks-v9",
     "count": 10,
     "chunkSize": 1000000,
     "total": 9400856,
     "size": 7050642
   },
-  "sha256": "fca175a440972fd78e769dc3770eb9d4a32097dbe685022a427beee796f1837c",
+  "sha256": "1ac49d73950e3b67de75fa5e423b3648c4fc23bb49bdbc40d27f964f693e337e",
   "forceUpdate": false,
   "updateNotes": "升级下载提速：包小了近三成，8线分镜像一起下，检查更新也快了。账不丢。",
   "apkUrls": [
-    "https://muse.ai/files/1614008131788216/2162725761077635/3km8xifu9oyh5ahlv156kbve/jin-kuaiji-v8.apk"
+    "https://muse.ai/files/1614008131788216/1535554961805231/3vzrxu6x6z9oavs5sgz0ojc5/jin-kuaiji-v9.apk"
   ]
 }
