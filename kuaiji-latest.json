@@ -1,17 +1,29 @@
 {
   "app": "JinKuaiJi",
-  "versionCode": 22,
-  "versionName": "22.0",
+  "versionCode": 23,
+  "versionName": "23.0",
   "apkUrl": "",
   "apkChunks": {
-    "dir": "kuaiji-chunks-v22",
+    "dir": "kuaiji-chunks-v23",
     "count": 10,
     "chunkSize": 1000000,
     "total": 9357168,
-    "size": 7017874
+    "size": 7017874,
+    "chunkSha256": [
+      "978fd5a77d3cb4852fc21dc088552d1a7602e19ad3cc288f84dd49120a7e1bdb",
+      "461cf5feaef52dadeb9d1377a203db965004c0f2e41348a77b905e21d276872e",
+      "141a8b9c6657db858a370c54bc126161d869ac21dcbfe58300821b02c999e7bb",
+      "c4b9e1c8619a7bc491f7ce8cb7452c013bee58e3e32ce38fcb7ac501be88658b",
+      "add428fa3e8acce2e66ff95eec1d99442a4d9f037da1fc070f395eb224cd68b0",
+      "2fba7a4ab2a5321ffa22b2c1185eea88d2acf8fddd463141c9b57c91c009edc9",
+      "eba285305a8109d183a2b5aac825fb84ec68d5f40ea48496a1478a2430d17541",
+      "1f1169b7cc58dce7bde3f264c82d1fc272f02206e94084b74258547f31e4fdca",
+      "b08dfc8ae42b87dbec25a8ebe9aff96554c2c9bfd3cd6a42822d5f8d37a7a1c9",
+      "d626811f3f35034c75f9f8744cddbbaeb0a17dff497f658ebb9302f83a1f59ca"
+    ]
   },
-  "sha256": "083c356f9db9e5d69acbdaea07ce78972d0820f6e783c67085dc0128e5929183",
+  "sha256": "c6db248d1d287729247ab430bbe9da13bb3f140e2a91003eb1e6ad3eb54b324b",
   "forceUpdate": false,
-  "updateNotes": "手动录入和相册上传同色；让工作更轻松行书大字，金培军签名；底部统计、明细、收款、录入。账不丢。",
+  "updateNotes": "彻底修升级串版：升级包每次换新名字，安装器不再拿旧包；去掉旧缓存镜像。账不丢。",
   "apkUrls": []
 }
