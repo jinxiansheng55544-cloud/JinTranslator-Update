@@ -1,19 +1,19 @@
 {
   "app": "JinKuaiJi",
-  "versionCode": 7,
-  "versionName": "7.0",
-  "apkUrl": "https://muse.ai/files/1614008131788216/1655752499101621/cgfd0e433vz10gt6lr1s6u1k/jin-kuaiji-v7.apk",
-  "apkUrls": [
-    "https://muse.ai/files/1614008131788216/1655752499101621/cgfd0e433vz10gt6lr1s6u1k/jin-kuaiji-v7.apk"
-  ],
+  "versionCode": 8,
+  "versionName": "8.0",
+  "apkUrl": "https://muse.ai/files/1614008131788216/2162725761077635/3km8xifu9oyh5ahlv156kbve/jin-kuaiji-v8.apk",
   "apkChunks": {
-    "dir": "kuaiji-chunks-v7",
-    "count": 14,
+    "dir": "kuaiji-chunks-v8",
+    "count": 10,
     "chunkSize": 1000000,
-    "total": 13251624,
-    "size": 9938716
+    "total": 9400856,
+    "size": 7050642
   },
-  "sha256": "2d6c9b4e9ba0bfe27eaa4e1a0ca9a259589ebd13224cf3262305cadcdcd9deb2",
+  "sha256": "fca175a440972fd78e769dc3770eb9d4a32097dbe685022a427beee796f1837c",
   "forceUpdate": false,
-  "updateNotes": "收款页点客户名字展开每次收款的时间和金额；备注写返工/补货/未定价或单价0，金额为0不计价、只记件数。账不丢。"
+  "updateNotes": "升级下载提速：包小了近三成，8线分镜像一起下，检查更新也快了。账不丢。",
+  "apkUrls": [
+    "https://muse.ai/files/1614008131788216/2162725761077635/3km8xifu9oyh5ahlv156kbve/jin-kuaiji-v8.apk"
+  ]
 }
