@@ -1,19 +1,19 @@
 {
   "app": "JinTranslatorMuse",
-  "versionCode": 28,
-  "versionName": "28.0",
-  "apkUrl": "https://muse.ai/files/1614008131788216/4241190872703161/zc5w9101u9euzzpm8x8iwmdn/jin-translator-v28.apk",
+  "versionCode": 29,
+  "versionName": "29.0",
+  "apkUrl": "https://muse.ai/files/1614008131788216/1827255601837811/9l9y5n7se6pxw4vqr0sph26l/jin-translator-v29.apk",
   "apkUrls": [
-    "https://muse.ai/files/1614008131788216/4241190872703161/zc5w9101u9euzzpm8x8iwmdn/jin-translator-v28.apk"
+    "https://muse.ai/files/1614008131788216/1827255601837811/9l9y5n7se6pxw4vqr0sph26l/jin-translator-v29.apk"
   ],
   "apkChunks": {
-    "dir": "apk-chunks-v28",
+    "dir": "apk-chunks-v29",
     "count": 9,
     "chunkSize": 1000000,
     "total": 8548956,
     "size": 6411716
   },
-  "sha256": "6a7e92f47f5203dc44e380758a026a1366ed21d3c3ef6717f9d75c13441e6e5d",
+  "sha256": "66cd483150d6381c0d6e9fee3a30851ecfbe06fce2e1f64a312dcee1f786843b",
   "forceUpdate": false,
   "updateNotes": "界面一屏，去标题头像，加宣传语、面对面、导入语言包、一键装全部语言包。设置不丢。"
 }
