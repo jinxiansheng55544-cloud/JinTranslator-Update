@@ -1,29 +1,29 @@
 {
   "app": "JinKuaiJi",
-  "versionCode": 41,
-  "versionName": "41.0",
+  "versionCode": 42,
+  "versionName": "42.0",
   "apkUrl": "",
   "apkChunks": {
-    "dir": "kuaiji-chunks-v41",
+    "dir": "kuaiji-chunks-v42",
     "count": 10,
     "chunkSize": 1000000,
     "total": 9373552,
     "size": 7030162,
     "chunkSha256": [
-      "2e370ad8a0bf1070278c71698ae243889e2f6ca3ff5f1c0fc22b784c7ee5e0d7",
-      "62c93cd432ee671f5aa01117797e25734ad00d1e793fafc2d711b2a4fc801d92",
-      "7f657f5793f36166ae27300d8aadd982272fec18905319f775a27f334d16b86b",
-      "371cd98c4c47a3d11d2da4112716deed6012d7b84ffbbd2389c9a6d96af36368",
-      "583e23cbb113f14b564a42c7de60779e51ae21854386c0b7bd2c67ec21283f23",
-      "c4944006d1a7c797493a22bc9ed268daca530e9f838251907ab6048b2b978de4",
-      "aba01f3ef77b0d8be5fcfbbbb92e699676c159f07a67b94dec06e8f6e46a94bf",
-      "28ca6dc2e4050fb69184c1c35cf0440fd2f5e19601f7840ea4f7607466345282",
-      "3f9aca81405e7dbdab742b54f0494f0a4c2cc8d84b0e8207285f36b7b51a7572",
-      "20f82b4ed7a664468cfdc09150d27ec0d2193244b53b59121911286760d0ebf3"
+      "508197e42e7db00cdcd84e6bcaaab2751cc51b59745fda57b3409c3aea237561",
+      "08d70dedde693f10c35ea0b4a53af6f428e1c6ab01d83cddd5fdef01e7aaf55d",
+      "9140588eb1a39817cf0312ee934823e73c9087dd0968fee2c78bd828b8f3639d",
+      "880f9ac1661a138664507fbaa5cde0d809c23f9a5c27800e870b6a7856b8eea3",
+      "bc4094adf6157e560ffbec2df70662fa55843fe7b616118026a69fef27b2b711",
+      "0616c5bfe982c654d467ac6d501d40f09812570f69aded88c50bbc372de0f5a5",
+      "47bfea6a41808440c11d960fc9acc4ff65e1907ddada45ff1759cf4a2e276ce9",
+      "9fdff40dffb60bff7b305b9c02e2c5f72aeae7f1208003ddf59694c58e8b6605",
+      "1529719a1e50b6f5edaeeb9d9adcd0abda436f6a40da13c420ec3d5bc89ccde3",
+      "6251577b16f63f6a9a32f7c8027e6f62523d9af014dc8d80098ac43f85e785b5"
     ]
   },
-  "sha256": "d690dc06fa35a2779b1f2f4767b9335f4e51d6c6f5661c1cd30ae9c7922fe4a9",
+  "sha256": "75b4ba3cf67250a4bc9b4e58066f7b8867db6ad0b41cb8edd0b0d6a7de666b5a",
   "forceUpdate": false,
-  "updateNotes": "让工作更轻松金培军只在没有录入时显示，有待核对单或正在录入时不显示，空白留给单子。账不丢，空账不覆盖。",
+  "updateNotes": "明细金额加宽一整行不折行，整元只显¥250不显.00；拍照直接调相机，相册上传直接打开相册，都不用选工具。账不丢，空账不覆盖。",
   "apkUrls": []
 }
