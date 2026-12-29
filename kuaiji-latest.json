@@ -1,29 +1,29 @@
 {
   "app": "JinKuaiJi",
-  "versionCode": 23,
-  "versionName": "23.0",
+  "versionCode": 24,
+  "versionName": "24.0",
   "apkUrl": "",
   "apkChunks": {
-    "dir": "kuaiji-chunks-v23",
+    "dir": "kuaiji-chunks-v24",
     "count": 10,
     "chunkSize": 1000000,
     "total": 9357168,
     "size": 7017874,
     "chunkSha256": [
-      "978fd5a77d3cb4852fc21dc088552d1a7602e19ad3cc288f84dd49120a7e1bdb",
-      "461cf5feaef52dadeb9d1377a203db965004c0f2e41348a77b905e21d276872e",
-      "141a8b9c6657db858a370c54bc126161d869ac21dcbfe58300821b02c999e7bb",
-      "c4b9e1c8619a7bc491f7ce8cb7452c013bee58e3e32ce38fcb7ac501be88658b",
-      "add428fa3e8acce2e66ff95eec1d99442a4d9f037da1fc070f395eb224cd68b0",
-      "2fba7a4ab2a5321ffa22b2c1185eea88d2acf8fddd463141c9b57c91c009edc9",
-      "eba285305a8109d183a2b5aac825fb84ec68d5f40ea48496a1478a2430d17541",
-      "1f1169b7cc58dce7bde3f264c82d1fc272f02206e94084b74258547f31e4fdca",
-      "b08dfc8ae42b87dbec25a8ebe9aff96554c2c9bfd3cd6a42822d5f8d37a7a1c9",
-      "d626811f3f35034c75f9f8744cddbbaeb0a17dff497f658ebb9302f83a1f59ca"
+      "5dce4d42bf182e13cbcf8b164c8b213df6403e872536ff6c07892cfd3ff8e357",
+      "d58f5766950aa6c9dd2eda6f1fb6f4d75fcb339aa1607d76475dc265ab7e090c",
+      "a9ddc65977b8e913ad70140bddaaba1bb3a018085547222458d9b7f8c23ce01f",
+      "459de5cfd2bf697387a63e1addb9b51b6e6fc399ed9c1ced6716e9acafcbf5fe",
+      "69283d95fe60121b3a993e403c818d92cbf01fba3d1528791d50f3ca0cf4de7e",
+      "90c839cd28d12584eaac43e75f749587c5f163689e7aea69dad9f6c51ead8149",
+      "039a5082dd65a80f2846d4cf6556347ff2360c2e82c1ff14b20ad33e7f65a8c1",
+      "952543e287bf0c8121e265175069706e8dbc9c4b4be300221eea86c422719242",
+      "0dff1aeb3588de6feaa8adf7179d44e5e7ef6c16e0c6ae714804113e65ec3bc0",
+      "03404f8183b9c8c600e4201a81998655f487cd9d7f4fa40c191c7b39f49c609e"
     ]
   },
-  "sha256": "c6db248d1d287729247ab430bbe9da13bb3f140e2a91003eb1e6ad3eb54b324b",
+  "sha256": "bb53a49a2476e783216118408fcf8215a8a051a0de21ead17109bc1f11f69e93",
   "forceUpdate": false,
-  "updateNotes": "彻底修升级串版：升级包每次换新名字，安装器不再拿旧包；去掉旧缓存镜像。账不丢。",
+  "updateNotes": "彻底修升级串版，删单红字提示加账单详情。账不丢。",
   "apkUrls": []
 }
