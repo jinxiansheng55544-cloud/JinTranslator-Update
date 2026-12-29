@@ -1,19 +1,19 @@
 {
   "app": "JinKuaiJi",
-  "versionCode": 10,
-  "versionName": "10.0",
-  "apkUrl": "https://muse.ai/files/1614008131788216/1467565592212004/ixykqoj0d9aln3wk8wnc77gk/jin-kuaiji-v10.apk",
+  "versionCode": 11,
+  "versionName": "11.0",
+  "apkUrl": "https://muse.ai/files/1614008131788216/1697593248569012/6zplsjyawqihj9i0ml2lvzrf/jin-kuaiji-v11.apk",
   "apkChunks": {
-    "dir": "kuaiji-chunks-v10",
+    "dir": "kuaiji-chunks-v11",
     "count": 10,
     "chunkSize": 1000000,
     "total": 9346244,
     "size": 7009682
   },
-  "sha256": "fa6f822f9607d28e6b5eb6e5dc52c8008a81da4d37ce8755ecfcfe48d7b1250b",
+  "sha256": "63a9dfffae23826aca9f410d9d07564a9eab523f7ed1e88472f42ec43e245894",
   "forceUpdate": false,
-  "updateNotes": "换上金总选定的美女打电脑图标（白背景干净版）。账不丢。",
+  "updateNotes": "手动录入挪到拍照上面，底部字一样大，顶部改白色协调；所有删除都改长按，防误删。账不丢。",
   "apkUrls": [
-    "https://muse.ai/files/1614008131788216/1467565592212004/ixykqoj0d9aln3wk8wnc77gk/jin-kuaiji-v10.apk"
+    "https://muse.ai/files/1614008131788216/1697593248569012/6zplsjyawqihj9i0ml2lvzrf/jin-kuaiji-v11.apk"
   ]
 }
