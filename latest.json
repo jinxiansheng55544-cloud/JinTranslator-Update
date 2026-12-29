@@ -1,9 +1,9 @@
 {
   "app": "JinTranslator",
-  "versionCode": 68,
-  "versionName": "1.0.0-alpha.59",
-  "apkUrl": "https://github.com/jinxiansheng55544-cloud/ccmv/releases/download/v1.0.0-alpha.59/app-debug.apk",
-  "sha256": "7a216fca09acb26069bc301ab8b39b42ece4c123e852de443300888953335bd9",
+  "versionCode": 69,
+  "versionName": "1.0.0-alpha.60",
+  "apkUrl": "https://github.com/jinxiansheng55544-cloud/ccmv/releases/download/v1.0.0-alpha.60/app-debug.apk",
+  "sha256": "5ce3988c166e888e26bfd0693ec6de15edb8f161d0dee2c5ae5576cd789a54c7",
   "forceUpdate": false,
-  "updateNotes": "修复中文语音引擎初始化失败时的处理：自动检查并尝试可用的中文语音引擎；只有中文语音就绪后才处理排队的翻译句子。"
+  "updateNotes": "修复 Android 11 及以上版本无法发现已安装文字转语音引擎的问题，增加 TTS 服务包可见性声明。"
 }
