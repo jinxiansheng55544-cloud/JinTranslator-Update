@@ -1,29 +1,29 @@
 {
   "app": "JinKuaiJi",
-  "versionCode": 38,
-  "versionName": "38.0",
+  "versionCode": 39,
+  "versionName": "39.0",
   "apkUrl": "",
   "apkChunks": {
-    "dir": "kuaiji-chunks-v38",
+    "dir": "kuaiji-chunks-v39",
     "count": 10,
     "chunkSize": 1000000,
-    "total": 9368088,
-    "size": 7026066,
+    "total": 9373552,
+    "size": 7030162,
     "chunkSha256": [
-      "7a4dda81d51979bcbc954b76327d05f83db6bb3e4ede96352132802fe4e02b99",
-      "2e1233c6c9960f71756d1227139062df21d46a4f5df26cbc9f93f11be00f09ad",
-      "023946576798870e48c1283c9d0ebfadfee90007467e355d53230e1e6a6bd99b",
-      "37b6bee45823a9a53d0af77b080f6688216f935073e5ea35c3298348868cca5f",
-      "641ed7627b9c2bd028c6b8dce9abb800befea1e62560cc84ffa5961470e036df",
-      "7764d7da0cd8c65ad2d28da57ae639c2925148320da5d04f38d39278d5094157",
-      "5aff3f39d061b16ce4bc0b2651647de6f94ad9ea748e2bc4590fcc5a4f0ef128",
-      "22bee728e1a2ad9e814b3ea2af575ab3c9d991e17f42fe9fab3518fc4cbceb17",
-      "04e0658f961be4595a38a48a7d0f3ac4c96d97b5bd407e3681d5a49a275dd993",
-      "d6e106626acc097d8abefa2c787febb9cca35ff835eb5a8d7036b80d64565bb3"
+      "8bcb1a7dcce395be51af7d5e252b7ae5696456fe2b8a8807ba859f6c12b83a38",
+      "0e901e6f904c62c661332ef857bcce4f93dc536c059a604620e33a47686ba84a",
+      "d437f847aca014873a830b610e9af27f9a7dd0b88c1390e382c7b62c7a0113bf",
+      "469f1a0c223fb116208828df81dacd4b32455141c028687bf18d38afc20000c2",
+      "67f8dc37a478959517b5fac739856203d5870bffe601f82fcc6a85259bf86c8c",
+      "bb550cfa372ebe87ba751ce1f070ce4cff4ad8b4387e4198b272ea7263bc9e35",
+      "6fcefd3db408d529d6969437ff22f4731be744bf58fc5c4d91f5d85695c4d159",
+      "620659f4ebfd517112333ad0df962cb1f5e091e53493375468b7fd7026e76930",
+      "de91ec99f36e03551705349e87bf50dd63fad46e9f39add2a4973f365d9d668e",
+      "ed5664b29ce7272dbf0e8210cd1f600f56ae878600aaed0663747f3d66cdc749"
     ]
   },
-  "sha256": "78a47a07d8631bfb3c611fee4224986112955230c4361b8f41ac94155ae43ee2",
+  "sha256": "a35e9cfd01dd7d6d706a54061d2cee42436e4dc4714be3d5b659a1422abaecfc",
   "forceUpdate": false,
-  "updateNotes": "明细单子能点看照片，照片存手机不丢；日期红框；录入绿圆圈完整；统计点客户名才显应收已收未付。账不丢。",
+  "updateNotes": "账保护：空账绝不覆盖，本地双份备份，本地空时打开自动从同步恢复账；统计客户名全显示。账不丢。",
   "apkUrls": []
 }
