@@ -1,29 +1,29 @@
 {
   "app": "JinKuaiJi",
-  "versionCode": 40,
-  "versionName": "40.0",
+  "versionCode": 41,
+  "versionName": "41.0",
   "apkUrl": "",
   "apkChunks": {
-    "dir": "kuaiji-chunks-v40",
+    "dir": "kuaiji-chunks-v41",
     "count": 10,
     "chunkSize": 1000000,
     "total": 9373552,
     "size": 7030162,
     "chunkSha256": [
-      "82f52281ac8304724ef569733b21ade9c135b7896724ee77675702861ef88df4",
-      "e5f85e416f023003693fe858f29d3dd19ee4b0d165ae704c893893792e730216",
-      "fadd91420db9509f00700a3519fb92e6f203004b90c2f1ee5cc25ace5b70f174",
-      "23379000214488e1ea9d2cabace4fab1631f2a4511166ba1fb5a610444de4f9d",
-      "927ae8aafa82e2c2c159178bf38436300c357806e6b40e54edcbc0329ed2928e",
-      "11cd16d4cc84c59ef90aa90303d16e84e7789ae78aa07906b29917c9da2b63c6",
-      "670647f45a73d8a7ecdabffa33dda58fe83dc1d0cd0be94c14981f3a5153c690",
-      "5b510864a61fccba02f7011ea936fad5bb92dea9795d62fcfca6cd1079441ee9",
-      "873f12de93ec0cc481f8cd4f2c83b155ee5164ab986018450019c4ca7b94adfd",
-      "67798056cdd97a7bdad95284bc5dffd40cc636f816effda5980658a0a5ff95c9"
+      "2e370ad8a0bf1070278c71698ae243889e2f6ca3ff5f1c0fc22b784c7ee5e0d7",
+      "62c93cd432ee671f5aa01117797e25734ad00d1e793fafc2d711b2a4fc801d92",
+      "7f657f5793f36166ae27300d8aadd982272fec18905319f775a27f334d16b86b",
+      "371cd98c4c47a3d11d2da4112716deed6012d7b84ffbbd2389c9a6d96af36368",
+      "583e23cbb113f14b564a42c7de60779e51ae21854386c0b7bd2c67ec21283f23",
+      "c4944006d1a7c797493a22bc9ed268daca530e9f838251907ab6048b2b978de4",
+      "aba01f3ef77b0d8be5fcfbbbb92e699676c159f07a67b94dec06e8f6e46a94bf",
+      "28ca6dc2e4050fb69184c1c35cf0440fd2f5e19601f7840ea4f7607466345282",
+      "3f9aca81405e7dbdab742b54f0494f0a4c2cc8d84b0e8207285f36b7b51a7572",
+      "20f82b4ed7a664468cfdc09150d27ec0d2193244b53b59121911286760d0ebf3"
     ]
   },
-  "sha256": "c2900b95f0ae45a8293e2693b864bed8a050851d0278a32f8cb54886a3c804a7",
+  "sha256": "d690dc06fa35a2779b1f2f4767b9335f4e51d6c6f5661c1cd30ae9c7922fe4a9",
   "forceUpdate": false,
-  "updateNotes": "待核对卡片文字横排整齐；拍照识别改中文优先、照片更清楚，认不清提示重拍或手填，不再弹乱码。账不丢，空账不覆盖。",
+  "updateNotes": "让工作更轻松金培军只在没有录入时显示，有待核对单或正在录入时不显示，空白留给单子。账不丢，空账不覆盖。",
   "apkUrls": []
 }
