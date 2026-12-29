@@ -1,12 +1,12 @@
 {
   "app": "JinTranslatorMuse",
-  "versionCode": 17,
-  "versionName": "17.0",
-  "apkUrl": "https://muse.ai/files/1614008131788216/1205125522201375/3m4pgrqk4mtgcrnehfo5jg47/jin-translator-v17.apk",
+  "versionCode": 18,
+  "versionName": "18.0",
+  "apkUrl": "https://muse.ai/files/1614008131788216/3204166889928503/8a3j089ij6092iu41odvc086/jin-translator-v18.apk",
   "apkUrls": [
-    "https://muse.ai/files/1614008131788216/1205125522201375/3m4pgrqk4mtgcrnehfo5jg47/jin-translator-v17.apk"
+    "https://muse.ai/files/1614008131788216/3204166889928503/8a3j089ij6092iu41odvc086/jin-translator-v18.apk"
   ],
-  "sha256": "de44adda373a5ac86e8b8db2f5d1589db7bc8bc1935f532598fc2796b7be153b",
+  "sha256": "c90e23b507f45a68627b1a688ea024294b55ff8cbd69c87deeecb92c80e85971",
   "forceUpdate": false,
-  "updateNotes": "检查更新改走国内镜像，不开VPN也能查更新升级。"
+  "updateNotes": "小圆点保活：掉了自动回来，开机和升级后自动显示，打开应用自动显示。"
 }
