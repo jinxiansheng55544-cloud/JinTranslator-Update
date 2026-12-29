@@ -1,9 +1,9 @@
 {
   "app": "JinTranslator",
-  "versionCode": 67,
-  "versionName": "1.0.0-alpha.58",
-  "apkUrl": "https://github.com/jinxiansheng55544-cloud/ccmv/releases/download/v1.0.0-alpha.58/app-debug.apk",
-  "sha256": "d456102a59a04a0e95e992ba6ffbdaedeebe27fb1ff45d2a232cc75835154dba",
+  "versionCode": 68,
+  "versionName": "1.0.0-alpha.59",
+  "apkUrl": "https://github.com/jinxiansheng55544-cloud/ccmv/releases/download/v1.0.0-alpha.59/app-debug.apk",
+  "sha256": "7a216fca09acb26069bc301ab8b39b42ece4c123e852de443300888953335bd9",
   "forceUpdate": false,
-  "updateNotes": "修复中文语音引擎初始化期间翻译结果被提前丢弃的问题；识别到的英语句子会等待中文语音就绪后再依次翻译播报。"
+  "updateNotes": "修复中文语音引擎初始化失败时的处理：自动检查并尝试可用的中文语音引擎；只有中文语音就绪后才处理排队的翻译句子。"
 }
