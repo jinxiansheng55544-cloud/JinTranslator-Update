@@ -1,12 +1,19 @@
 {
   "app": "JinTranslatorMuse",
-  "versionCode": 22,
-  "versionName": "22.0",
-  "apkUrl": "https://muse.ai/files/1614008131788216/1025136483543141/q7xc3l3tps2ed0jtrau4d2dl/jin-translator-v22.apk",
+  "versionCode": 23,
+  "versionName": "23.0",
+  "apkUrl": "https://muse.ai/files/1614008131788216/4214037662065635/0grsnto79y4ima2bqds9ux0g/jin-translator-v23.apk",
   "apkUrls": [
-    "https://muse.ai/files/1614008131788216/1025136483543141/q7xc3l3tps2ed0jtrau4d2dl/jin-translator-v22.apk"
+    "https://muse.ai/files/1614008131788216/4214037662065635/0grsnto79y4ima2bqds9ux0g/jin-translator-v23.apk"
   ],
-  "sha256": "795c06bcb8c50a5272e75b80d97e5f464956a1629a9faca4dc67cbdedae28db9",
+  "apkChunks": {
+    "dir": "apk-chunks-v23",
+    "count": 9,
+    "chunkSize": 1000000,
+    "total": 8559880,
+    "size": 6419908
+  },
+  "sha256": "a8e4c71b14ac58c666d08b1dccfe912c85c1c21a248a2255a44e0cd3ac9b48a5",
   "forceUpdate": false,
-  "updateNotes": "升级包瘦身了：从51MB降到6MB多，下载快很多。英文识别包已经装好的不用重下，设置不丢。以后下载升级包改多线一起下，还显示下载进度。"
+  "updateNotes": "这次升级下载改走国内镜像了，快很多，还显示下载进度。这一版装好以后，以后在应用里点检查更新就能直接快下，不用再等半天。设置不丢，英文识别包不用重下。"
 }
