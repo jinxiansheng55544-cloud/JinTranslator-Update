@@ -1,29 +1,29 @@
 {
   "app": "JinKuaiJi",
-  "versionCode": 33,
-  "versionName": "33.0",
+  "versionCode": 35,
+  "versionName": "35.0",
   "apkUrl": "",
   "apkChunks": {
-    "dir": "kuaiji-chunks-v33",
+    "dir": "kuaiji-chunks-v35",
     "count": 10,
     "chunkSize": 1000000,
     "total": 9362628,
     "size": 7021970,
     "chunkSha256": [
-      "9a02a872e76a2777e286b592af5b9fe0bb42372af87932014edef231f2abdb66",
-      "e1d9549eb4f77b35a319ec8a762616a6ac3541881988d2342b573fd0d1ad5938",
-      "6130cd4c5bfa4629cf0fb6c28f92434105085db58979cf805c95a652ccba5c58",
-      "8f0bc90cc86f33ee7f5b4fdb68acbbb2ffff2ef3a571f1422ced1062edf58930",
-      "8ab1b61308a6bcf110252febe3aba0750faca93d7cdaf64e2d6807d67f6f502f",
-      "b236bb15c48db22a20ee83cc72dd761173f43f62d4f5ab37e7325dbd859eaf0b",
-      "8307d5a43bb7fb43ca8eecb4981f63dae5f5695b91e0ca7571ab06f3557a0d96",
-      "14857deced4aa95b9bc35dda6aee8969dc26dace758e99c730e5eaa9d486b445",
-      "a563ff3bb2b28dd5cb386ff616f6f3f0d481e447042cad7715ba8d1a5566fa09",
-      "b71c0231dc1f0440c5408ac17d3db473eafbcc7330c0bf3da32545f7937ea535"
+      "21263b97438077320ce6a9862452aabcecedb365cc3c9d304363228954b22bbe",
+      "1f6bfd54f70d19e577a15abb39b067b98b7415bd99a0e8858694f31220b718bf",
+      "201000753ebbcd90093d0a8daab1b7e080a4fb24b345a486882b302f638709ce",
+      "35af4aae0fef6408668947fcc9f64fe3ea8f3a781bfef9c492cfa9310e8acba5",
+      "33fa31d186369036c87dc5fccc6f1b34ef3a6de6550b561de1f88aef393bec81",
+      "ed869e42fa697246c7de4f7f50c7b4d7309b8d2c0eea4a06cc47fd5815ff0f9a",
+      "a5a07c2d275b253efd0d02a82f8b18a36c12c67ba427ed8a10477a710443ca54",
+      "fce8788e8c2fe9326cca8c20472665a675f21c04e49e5fa1a66f2051df7273dd",
+      "2d3cddcca81470f35d481ec70eae894712c10562bd0d79af40ae3d7d506efa0b",
+      "4d95a8b814172354190bf9998b3770b6746f84482e9950c355433c9760200dca"
     ]
   },
-  "sha256": "a5f64d1e9830d8a0185d232f7492f0c0290808b1f34494da2e8a2ba0ec718982",
+  "sha256": "d2d2feb26f4e53af9001821130fbc6205f0f3f46bf051406293f1ac0af6d1912",
   "forceUpdate": false,
-  "updateNotes": "去掉制单人字样，客户名完整，收款每次收款日期，顶部金会计行书金色，排版整齐。账不丢。",
+  "updateNotes": "收款每笔一行整齐；统计和明细全部不显最后录入，点客户才显；签名恢复。各页排版整齐，账不丢。",
   "apkUrls": []
 }
