@@ -1,19 +1,19 @@
 {
   "app": "JinKuaiJi",
-  "versionCode": 17,
-  "versionName": "17.0",
-  "apkUrl": "https://muse.ai/files/1614008131788216/1716817196783256/8upo6y5qmgb2314j74bbdon5/jin-kuaiji-v17.apk",
+  "versionCode": 18,
+  "versionName": "18.0",
+  "apkUrl": "https://muse.ai/files/1614008131788216/2867399993654421/cspf57o0y71gfzry9hzx2bg3/jin-kuaiji-v18.apk",
   "apkChunks": {
-    "dir": "kuaiji-chunks-v17",
+    "dir": "kuaiji-chunks-v18",
     "count": 10,
     "chunkSize": 1000000,
     "total": 9346244,
     "size": 7009682
   },
-  "sha256": "5d44e1085ebd9f3dff126b07118a7ba58b44e29b4319eea1b8af8b480c88d567",
+  "sha256": "59f477717dfbf536a9006700e74ac6d5ae7c21d7ceb186621cd641b2fad28eba",
   "forceUpdate": false,
-  "updateNotes": "录入页：手动录入和相册上传一样大并排在上面，拍照录入大按钮在下面；底部中间绿色圆圈是录入；保存收款有成功提示；每笔收款点「查看收款日期」能改日期。账不丢。",
+  "updateNotes": "录入页空白处写上「让工作更轻松」。含v17全部改动，账不丢。",
   "apkUrls": [
-    "https://muse.ai/files/1614008131788216/1716817196783256/8upo6y5qmgb2314j74bbdon5/jin-kuaiji-v17.apk"
+    "https://muse.ai/files/1614008131788216/2867399993654421/cspf57o0y71gfzry9hzx2bg3/jin-kuaiji-v18.apk"
   ]
 }
