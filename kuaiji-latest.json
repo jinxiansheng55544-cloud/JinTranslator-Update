@@ -1,19 +1,19 @@
 {
   "app": "JinKuaiJi",
-  "versionCode": 9,
-  "versionName": "9.0",
-  "apkUrl": "https://muse.ai/files/1614008131788216/1535554961805231/3vzrxu6x6z9oavs5sgz0ojc5/jin-kuaiji-v9.apk",
+  "versionCode": 10,
+  "versionName": "10.0",
+  "apkUrl": "https://muse.ai/files/1614008131788216/1467565592212004/ixykqoj0d9aln3wk8wnc77gk/jin-kuaiji-v10.apk",
   "apkChunks": {
-    "dir": "kuaiji-chunks-v9",
+    "dir": "kuaiji-chunks-v10",
     "count": 10,
     "chunkSize": 1000000,
-    "total": 9400856,
-    "size": 7050642
+    "total": 9346244,
+    "size": 7009682
   },
-  "sha256": "1ac49d73950e3b67de75fa5e423b3648c4fc23bb49bdbc40d27f964f693e337e",
+  "sha256": "fa6f822f9607d28e6b5eb6e5dc52c8008a81da4d37ce8755ecfcfe48d7b1250b",
   "forceUpdate": false,
-  "updateNotes": "升级下载提速：包小了近三成，8线分镜像一起下，检查更新也快了。账不丢。",
+  "updateNotes": "换上金总选定的美女打电脑图标（白背景干净版）。账不丢。",
   "apkUrls": [
-    "https://muse.ai/files/1614008131788216/1535554961805231/3vzrxu6x6z9oavs5sgz0ojc5/jin-kuaiji-v9.apk"
+    "https://muse.ai/files/1614008131788216/1467565592212004/ixykqoj0d9aln3wk8wnc77gk/jin-kuaiji-v10.apk"
   ]
 }
