@@ -1,29 +1,29 @@
 {
   "app": "JinKuaiJi",
-  "versionCode": 24,
-  "versionName": "24.0",
+  "versionCode": 25,
+  "versionName": "25.0",
   "apkUrl": "",
   "apkChunks": {
-    "dir": "kuaiji-chunks-v24",
+    "dir": "kuaiji-chunks-v25",
     "count": 10,
     "chunkSize": 1000000,
     "total": 9357168,
     "size": 7017874,
     "chunkSha256": [
-      "5dce4d42bf182e13cbcf8b164c8b213df6403e872536ff6c07892cfd3ff8e357",
-      "d58f5766950aa6c9dd2eda6f1fb6f4d75fcb339aa1607d76475dc265ab7e090c",
-      "a9ddc65977b8e913ad70140bddaaba1bb3a018085547222458d9b7f8c23ce01f",
-      "459de5cfd2bf697387a63e1addb9b51b6e6fc399ed9c1ced6716e9acafcbf5fe",
-      "69283d95fe60121b3a993e403c818d92cbf01fba3d1528791d50f3ca0cf4de7e",
-      "90c839cd28d12584eaac43e75f749587c5f163689e7aea69dad9f6c51ead8149",
-      "039a5082dd65a80f2846d4cf6556347ff2360c2e82c1ff14b20ad33e7f65a8c1",
-      "952543e287bf0c8121e265175069706e8dbc9c4b4be300221eea86c422719242",
-      "0dff1aeb3588de6feaa8adf7179d44e5e7ef6c16e0c6ae714804113e65ec3bc0",
-      "03404f8183b9c8c600e4201a81998655f487cd9d7f4fa40c191c7b39f49c609e"
+      "c45ffd00c3301add8a3b2fd21678177334bc1c064ec7bd5d394af00fc3eb5d91",
+      "8ac379c00fccda160c4624ff54d866c2ea58db57eddfb609285e8707d823d6dd",
+      "892355055dd3114fb9f8c3fe4bff265344f42cc35d5e48564ef5be8bfe5488bc",
+      "76beafc0689e64af4a73185af86f40c6f0b257c9a882395929103e99f644b762",
+      "240799d437c306ce3be7e1474c29b7bd4ac49b61a3da6be7d3ae0932fc316536",
+      "7213070d5847e4cff4b38f303a5a71efb787a823061021694c8fa335774c76c4",
+      "274f525308b629fee3db6d474cf0dcf2ff993e90184176bbabce39f1194766f6",
+      "d3e31347a52a89e18804cb5fd8e38c15c87bb7239a8d87f5f71294b73f0d5545",
+      "c45da210f0ea3f7d83f0b43c48edfba6fc2d15d718933e7c2a55d10de03be5b0",
+      "c59530f785a18cc61fda9022598fbd2e1ca12de5d605c1d3f3e40006c51ced4b"
     ]
   },
-  "sha256": "bb53a49a2476e783216118408fcf8215a8a051a0de21ead17109bc1f11f69e93",
+  "sha256": "5e02fe8e7203bb4e2d7874b688ea812164c8773dbd449de82c86c140e0401579",
   "forceUpdate": false,
-  "updateNotes": "彻底修升级串版，删单红字提示加账单详情。账不丢。",
+  "updateNotes": "彻底修升级串版，删单红字提示加账单详情，明细最后录入的单绿色显示。账不丢。",
   "apkUrls": []
 }
