@@ -1,29 +1,29 @@
 {
   "app": "JinKuaiJi",
-  "versionCode": 37,
-  "versionName": "37.0",
+  "versionCode": 38,
+  "versionName": "38.0",
   "apkUrl": "",
   "apkChunks": {
-    "dir": "kuaiji-chunks-v37",
+    "dir": "kuaiji-chunks-v38",
     "count": 10,
     "chunkSize": 1000000,
     "total": 9368088,
     "size": 7026066,
     "chunkSha256": [
-      "ec0f28b33e09118374afff97417c30e9f65f73f8127d1116fb414ea9fae6d9af",
-      "fd2fa98ae5233e875ada18eb83ce22446248ecf52604246bf7b9d5ca2ae94947",
-      "918e3c2c524666856d102e656d2b1f62b174b3bbb3d644c5986689c87f4f4f81",
-      "4c08fd44ce6f2ebf34adfd5dd8ca925daa8f3aa4b2ea524271bd512082a4aea8",
-      "e75735ef060af1955b7c300df8df90ea1a51c8571f481c4271050e5dc9124955",
-      "ad38aa2c33031b092f3695123bdc9d3db170d5aa63748c0ef50296a4e2a0aa5b",
-      "edbdd456f8c26992bd84c3de6c8d456f19e7cc7776c533a5929e95fd0148b004",
-      "5107dfc88309c4a4975ed631e486b3a023d216b78a1d18b551cc73c3e6b18da7",
-      "404066a7ec3c4158b7bd3bb4a76d720dff3b5c255aa7a1af0ffb665360e349de",
-      "4f6be520eca7cf7db41df68e8f29bc7c29ee48e404cc1a6d92cbed65cd6b9742"
+      "7a4dda81d51979bcbc954b76327d05f83db6bb3e4ede96352132802fe4e02b99",
+      "2e1233c6c9960f71756d1227139062df21d46a4f5df26cbc9f93f11be00f09ad",
+      "023946576798870e48c1283c9d0ebfadfee90007467e355d53230e1e6a6bd99b",
+      "37b6bee45823a9a53d0af77b080f6688216f935073e5ea35c3298348868cca5f",
+      "641ed7627b9c2bd028c6b8dce9abb800befea1e62560cc84ffa5961470e036df",
+      "7764d7da0cd8c65ad2d28da57ae639c2925148320da5d04f38d39278d5094157",
+      "5aff3f39d061b16ce4bc0b2651647de6f94ad9ea748e2bc4590fcc5a4f0ef128",
+      "22bee728e1a2ad9e814b3ea2af575ab3c9d991e17f42fe9fab3518fc4cbceb17",
+      "04e0658f961be4595a38a48a7d0f3ac4c96d97b5bd407e3681d5a49a275dd993",
+      "d6e106626acc097d8abefa2c787febb9cca35ff835eb5a8d7036b80d64565bb3"
     ]
   },
-  "sha256": "380bd123274fbc1792ba3f9e42f461211ba8469442329d3e6b27fac7499dcd36",
+  "sha256": "78a47a07d8631bfb3c611fee4224986112955230c4361b8f41ac94155ae43ee2",
   "forceUpdate": false,
-  "updateNotes": "底部功能键固定不隐藏；明细客户名全显示默认只显名单点全部看订单；统计只显应收已收未付；不能左右滑；客户档案加联系方式货品档案加备注。账不丢。",
+  "updateNotes": "明细单子能点看照片，照片存手机不丢；日期红框；录入绿圆圈完整；统计点客户名才显应收已收未付。账不丢。",
   "apkUrls": []
 }
