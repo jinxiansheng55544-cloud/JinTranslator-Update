@@ -1,17 +1,17 @@
 {
   "app": "JinKuaiJi",
-  "versionCode": 20,
-  "versionName": "20.0",
+  "versionCode": 22,
+  "versionName": "22.0",
   "apkUrl": "",
   "apkChunks": {
-    "dir": "kuaiji-chunks-v20",
+    "dir": "kuaiji-chunks-v22",
     "count": 10,
     "chunkSize": 1000000,
-    "total": 9346244,
-    "size": 7009682
+    "total": 9357168,
+    "size": 7017874
   },
-  "sha256": "17e0e73f04c4b8be01c287b1e13973cd72381b18388beabfff09d66068efb8f3",
+  "sha256": "083c356f9db9e5d69acbdaea07ce78972d0820f6e783c67085dc0128e5929183",
   "forceUpdate": false,
-  "updateNotes": "顶部灰条去掉，状态栏改白色和标题栏连成一片；拍完提示改简洁，黄色红色标明。账不丢。",
+  "updateNotes": "手动录入和相册上传同色；让工作更轻松行书大字，金培军签名；底部统计、明细、收款、录入。账不丢。",
   "apkUrls": []
 }
