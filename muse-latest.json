@@ -1,12 +1,12 @@
 {
   "app": "JinTranslatorMuse",
-  "versionCode": 19,
-  "versionName": "19.0",
-  "apkUrl": "https://muse.ai/files/1614008131788216/2302299540317107/gqbkpke8mfmgw2ebecgga0u1/jin-translator-v19.apk",
+  "versionCode": 20,
+  "versionName": "20.0",
+  "apkUrl": "https://muse.ai/files/1614008131788216/1156412480734796/npwc35lshxtqye4n50d8xv3v/jin-translator-v20.apk",
   "apkUrls": [
-    "https://muse.ai/files/1614008131788216/2302299540317107/gqbkpke8mfmgw2ebecgga0u1/jin-translator-v19.apk"
+    "https://muse.ai/files/1614008131788216/1156412480734796/npwc35lshxtqye4n50d8xv3v/jin-translator-v20.apk"
   ],
-  "sha256": "2d74cb77fc6371cf62e7d301c54a5a6704671519fce1cc244dc1ab12e760ce62",
+  "sha256": "7a68e751d4360f1d19ed169a56e627f9aa1da29c4c4b424904678569f1ee3c54",
   "forceUpdate": false,
-  "updateNotes": "换新美女小圆点，翻译播报时像说话；界面变漂亮，去掉下面提示文字。"
+  "updateNotes": "小圆点换白背景美女；新增屏幕翻译，点小圆点菜单或主界面按钮，识屏幕英文译中文播报；界面变漂亮；去掉故障记录按钮。"
 }
