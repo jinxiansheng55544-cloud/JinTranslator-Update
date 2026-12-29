@@ -1,17 +1,28 @@
 {
   "app": "JinTranslatorMuse",
-  "versionCode": 36,
-  "versionName": "36.0",
+  "versionCode": 37,
+  "versionName": "37.0",
   "apkUrl": "",
   "apkChunks": {
-    "dir": "apk-chunks-v36",
+    "dir": "apk-chunks-v37",
     "count": 9,
     "chunkSize": 1000000,
     "total": 8554416,
-    "size": 6415812
+    "size": 6415812,
+    "chunkSha256": [
+      "804f4ec387a3ab2d986de1698934a1f7fd4a2a3906f12cd1a695bf77d3675bc9",
+      "aa82c40e964ca0f29c12d12235c6914a5b12b72ab6bcbc742b6fb0437484b19f",
+      "eec4a2d852929bc4f12bc3a3b4ed8a95d7d89cc3304c8534c38af85e742daf72",
+      "6a4bf7b1ddeffd14357aa53788cc7a3bb9d58966c0ed69582f61780be56876d0",
+      "aa82886ec00ace472b6c5e6c00fdb94714d12d43df7e5939755ae0906e3a658b",
+      "d9182a4d7965e8ec9a1f4365347496e4e7c2ffe0974cf284ed7988b428d5d974",
+      "a618e95556a95c5b9ac371ac60e8e3ad806a41fb3ab47de96db82d962b27ffe5",
+      "767f7726b0b8867f65ba4a75f4e2db1ebdeb9a2e28c7d8f62a32ce7d0fd9c009",
+      "f2e0efb5e7f203e292afb4d8f717174f4b058986b10e46c445854d45757bb11a"
+    ]
   },
-  "sha256": "fcb5693f0b327d916593846ce8b7be6878d9a53377ee970faa6e23a5031194ea",
+  "sha256": "e5a83facd143abb54ff52cbb33e97761cb378adf3bd44c15f483226d6163999f",
   "forceUpdate": false,
-  "updateNotes": "语言包合成一个按钮点开选自动或手动；小圆圈女人不张嘴，镜头拉远。设置不丢。",
+  "updateNotes": "彻底修升级串版：升级包每次换新名字，安装器不再拿旧包。设置不丢。",
   "apkUrls": []
 }
