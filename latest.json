@@ -1,9 +1,9 @@
 {
   "app": "JinTranslator",
-  "versionCode": 63,
-  "versionName": "1.0.0-alpha.54",
-  "apkUrl": "https://github.com/jinxiansheng55544-cloud/ccmv/releases/download/v1.0.0-alpha.54/app-debug.apk",
-  "sha256": "60bfbb9457b0d9787d09e5e80b0d7adb804f81c7bae2550010c85b9562d1390a",
+  "versionCode": 64,
+  "versionName": "1.0.0-alpha.55",
+  "apkUrl": "https://github.com/jinxiansheng55544-cloud/ccmv/releases/download/v1.0.0-alpha.55/app-debug.apk",
+  "sha256": "3328b7684104f691335d466b828961e499d015fae4f860b8aff3610380b1be83",
   "forceUpdate": false,
-  "updateNotes": "接入微软在线翻译设置；配置微软翻译密钥后可使用在线翻译，未配置时使用本地翻译。保留英语语音识别及普通话语音播报。"
+  "updateNotes": "修复音频翻译停止时识别线程与 Vosk 原生模型释放之间的竞态，降低停止服务时闪退风险；保留微软在线翻译与本地翻译回退。"
 }
