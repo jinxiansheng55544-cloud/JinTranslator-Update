@@ -1,20 +1,20 @@
 {
   "app": "JinKuaiJi",
-  "versionCode": 82,
-  "versionName": "82.0",
-  "updateNotes": "取消腾讯云，只用Muse云端看图识别，提速；账不丢。",
+  "versionCode": 83,
+  "versionName": "83.0",
+  "updateNotes": "修检查更新总提示没查全，镜像竞速超时已是最新就直接提示；账不丢。",
   "apkUrl": "",
   "apkChunks": {
-    "dir": "kuaiji-chunks-v82",
+    "dir": "kuaiji-chunks-v83",
     "count": 1,
     "chunkSize": 500000,
     "total": 241476,
     "size": 181106,
     "chunkSha256": [
-      "e3182a1c4b3afd2a194211ab6f37e3fb004758a8c5b2e0bca155dff12e737e3e"
+      "6e5d3daf92aae2e366325febcaad729532f261b9897ea5fea2cdd38d05e9cc06"
     ]
   },
-  "sha256": "a463d9f6c99fb0f7ba59ba2ba5c5f9b47961d420c8b72f447fcdd6bea6781835",
+  "sha256": "25ca2c72a56fb9c651da9087ba7f2e593a70f8101452bd16db4a17e42ffee4fa",
   "forceUpdate": false,
   "apkUrls": []
 }
