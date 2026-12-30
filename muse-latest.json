@@ -1,28 +1,28 @@
 {
   "app": "JinTranslatorMuse",
-  "versionCode": 38,
-  "versionName": "38.0",
+  "versionCode": 39,
+  "versionName": "39.0",
   "apkUrl": "",
   "apkChunks": {
-    "dir": "apk-chunks-v38",
+    "dir": "apk-chunks-v39",
     "count": 9,
     "chunkSize": 1000000,
     "total": 8559880,
     "size": 6419908,
     "chunkSha256": [
-      "eab18dc99b1f5576a5b164b7748ec16116c1c9774584ff9706c7c522be4ede94",
-      "9ac4e07980e08652f32f7e6f8ec84b2240a780de83446449943bfbac72733ef2",
-      "aee0d18c140d1a40c74a3eadd8785c0189d708ba0c329682ae26dfecff45f13f",
-      "f2bd3476d06af4f452732a21751c6d6db4d691c595595ff5d5ddd32bac273487",
-      "c34e8f4f6ae96249980e184193cdef0e5bd21f047ed52a85c599c8426ac100de",
-      "81ca16be55c653ba8e2324808f87bbcf9ad6c30a0352e4ee36ccd2560ab1062f",
-      "fd628267b8e94c74ad9a3754de2f7652c6590419b59ba3f18cb24a83179d65ee",
-      "039d214e2040c8f288f8af1ac3b1476de80c6cf699e2e3ba12134bc085e27fa8",
-      "2aefce6e80c17d5e968f1512fe9a9c4b0d3a2e9e850cb4e1ba22dbe7f690a22e"
+      "9db452e447067ef6f0ef39b14f876988d458317cfa9d42f259707cee833cd3d1",
+      "4b6041fb8efc8e4dc30c7b673214cb96d83bd2d840cad602324a2c0011264099",
+      "77264acf697b992bedf6b477e11f920fc22c109f9a238f4f13a3e896cc5358dd",
+      "274ff52b3242538be1fe28bc48ab0cd2ab8f261a1dcf991a6c022da75368d362",
+      "f71b7c131ebfb96f7560cac0abd035160a7df6fd1d05eefd9ada529fcfbe13c3",
+      "cb486662752d5f4167dc73b9d7b8518d1798aff401d45ca55bbcc327b5a7b7e2",
+      "ecb5d5bf101ce4e98ec76cbee0098c21e015ab303fce666a8bc022363a768db5",
+      "9bf7653e45139403c20a63c49509c35aa6f11915745359d3f58e91f1fbdd2ff1",
+      "c57ca2f62ed626373aedb6bfbe200e70ff06328d07f99d847912804dfcf9dc50"
     ]
   },
-  "sha256": "4a1dcacf81465082f2005647f69ebfc1dcabb4a3125b75b5b826006113a7f4c7",
+  "sha256": "a0f1fd08b7b8bbb6872303c67bee9f9cbd69c64453546904c6033ddc838cf501",
   "forceUpdate": false,
-  "updateNotes": "翻译更连贯：整句翻译不硬切，句子按顺序播报不乱序，短句合并一口气播，语速自然。设置不丢。",
+  "updateNotes": "界面改全屏米白扁平排版；屏幕翻译中文原位盖住英文点屏幕消失；面对面实时自动识别方向；语音更准更连贯。设置不丢。",
   "apkUrls": []
 }
