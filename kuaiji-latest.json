@@ -1,20 +1,20 @@
 {
   "app": "JinKuaiJi",
-  "versionCode": 87,
-  "versionName": "87.0",
-  "updateNotes": "识别直达提速：照片一到立刻看图，回填更快；账不丢。",
+  "versionCode": 88,
+  "versionName": "88.0",
+  "updateNotes": "待核对图片上下滑动更流畅；账不丢。",
   "apkUrl": "",
   "apkChunks": {
-    "dir": "kuaiji-chunks-v87",
+    "dir": "kuaiji-chunks-v88",
     "count": 1,
     "chunkSize": 500000,
     "total": 241476,
     "size": 181106,
     "chunkSha256": [
-      "c5df7012bab373fad1729b18de36a7989d13fae54a76b6deb7797662d39513a4"
+      "c3e00288522b303b39905e564a2218d7c1660329e316b69ad4af0ba4a118391c"
     ]
   },
-  "sha256": "9537dc231f3456bbbb590f16e49c1a258576c2880bfaaae2d4d35d68fbfe4a52",
+  "sha256": "cfb017fd42e8e8c088bab48803a3d6331115d699ad7dd7bccf1c4077270bfa66",
   "forceUpdate": false,
   "apkUrls": []
 }
