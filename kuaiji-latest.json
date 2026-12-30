@@ -1,20 +1,20 @@
 {
   "app": "JinKuaiJi",
-  "versionCode": 83,
-  "versionName": "83.0",
-  "updateNotes": "修检查更新总提示没查全，镜像竞速超时已是最新就直接提示；账不丢。",
+  "versionCode": 84,
+  "versionName": "84.0",
+  "updateNotes": "修云端看图卡在识别中，上传自动重试重传，打开应用卡住的单自动续传回填；账不丢。",
   "apkUrl": "",
   "apkChunks": {
-    "dir": "kuaiji-chunks-v83",
+    "dir": "kuaiji-chunks-v84",
     "count": 1,
     "chunkSize": 500000,
     "total": 241476,
     "size": 181106,
     "chunkSha256": [
-      "6e5d3daf92aae2e366325febcaad729532f261b9897ea5fea2cdd38d05e9cc06"
+      "df7dd32ef79bf9a781a8eddf369961ebbd2e50ddad1ccc4182cedeb7cb113368"
     ]
   },
-  "sha256": "25ca2c72a56fb9c651da9087ba7f2e593a70f8101452bd16db4a17e42ffee4fa",
+  "sha256": "d1e363851b463694a88544eea1b3fb061c4077dbd0ee9f7d97b314af01acb465",
   "forceUpdate": false,
   "apkUrls": []
 }
