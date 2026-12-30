@@ -1,20 +1,20 @@
 {
   "app": "JinKuaiJi",
-  "versionCode": 84,
-  "versionName": "84.0",
-  "updateNotes": "修云端看图卡在识别中，上传自动重试重传，打开应用卡住的单自动续传回填；账不丢。",
+  "versionCode": 85,
+  "versionName": "85.0",
+  "updateNotes": "云端看图提速：照片直达Muse看图，回填更快；账不丢。",
   "apkUrl": "",
   "apkChunks": {
-    "dir": "kuaiji-chunks-v84",
+    "dir": "kuaiji-chunks-v85",
     "count": 1,
     "chunkSize": 500000,
     "total": 241476,
     "size": 181106,
     "chunkSha256": [
-      "df7dd32ef79bf9a781a8eddf369961ebbd2e50ddad1ccc4182cedeb7cb113368"
+      "c2b9fed7c4fe6415fe177774c720adc51359169b4482f5c99701a540ee0aae84"
     ]
   },
-  "sha256": "d1e363851b463694a88544eea1b3fb061c4077dbd0ee9f7d97b314af01acb465",
+  "sha256": "5779f8428ec86cb432fb59cc43a7d374a59cdfcca3e16e4838259f4bab0517a5",
   "forceUpdate": false,
   "apkUrls": []
 }
