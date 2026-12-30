@@ -1,20 +1,20 @@
 {
   "app": "JinKuaiJi",
-  "versionCode": 85,
-  "versionName": "85.0",
-  "updateNotes": "云端看图提速：照片直达Muse看图，回填更快；账不丢。",
+  "versionCode": 86,
+  "versionName": "86.0",
+  "updateNotes": "云端看图再提速：拍照前预热通道，回填更快；账不丢。",
   "apkUrl": "",
   "apkChunks": {
-    "dir": "kuaiji-chunks-v85",
+    "dir": "kuaiji-chunks-v86",
     "count": 1,
     "chunkSize": 500000,
     "total": 241476,
     "size": 181106,
     "chunkSha256": [
-      "c2b9fed7c4fe6415fe177774c720adc51359169b4482f5c99701a540ee0aae84"
+      "c7865a273ddb1f09ee6946f778d4595aba1e14999ddc939689037f93e253bed9"
     ]
   },
-  "sha256": "5779f8428ec86cb432fb59cc43a7d374a59cdfcca3e16e4838259f4bab0517a5",
+  "sha256": "3114b172219e248a6c206d4e18cf12af350723747b9b4d528066831347dbf01c",
   "forceUpdate": false,
   "apkUrls": []
 }
