@@ -1,20 +1,20 @@
 {
   "app": "JinKuaiJi",
-  "versionCode": 81,
-  "versionName": "81.0",
-  "updateNotes": "修货品名下拉三角点了没反应，点开可选历史货品；微信收款监听加强，账不丢。",
+  "versionCode": 82,
+  "versionName": "82.0",
+  "updateNotes": "取消腾讯云，只用Muse云端看图识别，提速；账不丢。",
   "apkUrl": "",
   "apkChunks": {
-    "dir": "kuaiji-chunks-v81",
+    "dir": "kuaiji-chunks-v82",
     "count": 1,
     "chunkSize": 500000,
     "total": 241476,
     "size": 181106,
     "chunkSha256": [
-      "4998589f1c795945290bf287455ec6a4bd99bd33a3b91839a8967b40caec33d7"
+      "e3182a1c4b3afd2a194211ab6f37e3fb004758a8c5b2e0bca155dff12e737e3e"
     ]
   },
-  "sha256": "7ec6ac5daf5e62fff5b7a604d13a2c8154f3ff21fde17ec212e2720fd9d7dbe6",
+  "sha256": "a463d9f6c99fb0f7ba59ba2ba5c5f9b47961d420c8b72f447fcdd6bea6781835",
   "forceUpdate": false,
   "apkUrls": []
 }
