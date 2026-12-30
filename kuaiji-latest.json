@@ -1,20 +1,20 @@
 {
   "app": "JinKuaiJi",
-  "versionCode": 77,
-  "versionName": "77.0",
-  "updateNotes": "单价没认出和客户不在名单自动云端看图回填，微信方括号转账能认进待确认，监听断开自动重连，账不丢。",
+  "versionCode": 78,
+  "versionName": "78.0",
+  "updateNotes": "印刷字签收第一联不当客户货品，拿不准自动云端看图，云端回传更快，账不丢。",
   "apkUrl": "",
   "apkChunks": {
-    "dir": "kuaiji-chunks-v77",
+    "dir": "kuaiji-chunks-v78",
     "count": 1,
     "chunkSize": 500000,
     "total": 236016,
     "size": 177010,
     "chunkSha256": [
-      "82de08bb9437d46a147ed96c6b0e80d8b49a5a7a7eba95e4ea1756ffc4116255"
+      "310027bc3fc1baca7685649b8aed90adfa7147c025f2526ea1bdffe0bb8e3aa6"
     ]
   },
-  "sha256": "d72e1d28421910839aa4c7850ea1c17fc47fe46e1ced698d6a13eab711a3506f",
+  "sha256": "bf043b0434c3c1c9d8e083ae40e6d7c6d7d7d30079e5191ae3dcc8a9bfb2ba3f",
   "forceUpdate": false,
   "apkUrls": []
 }
