@@ -1,20 +1,20 @@
 {
   "app": "JinKuaiJi",
-  "versionCode": 88,
-  "versionName": "88.0",
-  "updateNotes": "待核对图片上下滑动更流畅；账不丢。",
+  "versionCode": 89,
+  "versionName": "89.0",
+  "updateNotes": "修照片传不上和同步慢：大包拆小块双路传，传完校验；账不丢。",
   "apkUrl": "",
   "apkChunks": {
-    "dir": "kuaiji-chunks-v88",
+    "dir": "kuaiji-chunks-v89",
     "count": 1,
     "chunkSize": 500000,
     "total": 241476,
     "size": 181106,
     "chunkSha256": [
-      "c3e00288522b303b39905e564a2218d7c1660329e316b69ad4af0ba4a118391c"
+      "423f790c1cf313557e0ab54c6b327fa2e2d7dcc548547061443a763c806e1f5d"
     ]
   },
-  "sha256": "cfb017fd42e8e8c088bab48803a3d6331115d699ad7dd7bccf1c4077270bfa66",
+  "sha256": "ed2b65ec9c94c44af155c338976ac8ecc2ddba5ca8e2a7cb6f4b93e75a8ef881",
   "forceUpdate": false,
   "apkUrls": []
 }
