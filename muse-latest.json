@@ -7,22 +7,22 @@
     "dir": "apk-chunks-v39",
     "count": 9,
     "chunkSize": 1000000,
-    "total": 8559880,
-    "size": 6419908,
+    "total": 8570800,
+    "size": 6428100,
     "chunkSha256": [
-      "9db452e447067ef6f0ef39b14f876988d458317cfa9d42f259707cee833cd3d1",
-      "4b6041fb8efc8e4dc30c7b673214cb96d83bd2d840cad602324a2c0011264099",
-      "77264acf697b992bedf6b477e11f920fc22c109f9a238f4f13a3e896cc5358dd",
-      "274ff52b3242538be1fe28bc48ab0cd2ab8f261a1dcf991a6c022da75368d362",
-      "f71b7c131ebfb96f7560cac0abd035160a7df6fd1d05eefd9ada529fcfbe13c3",
-      "cb486662752d5f4167dc73b9d7b8518d1798aff401d45ca55bbcc327b5a7b7e2",
-      "ecb5d5bf101ce4e98ec76cbee0098c21e015ab303fce666a8bc022363a768db5",
-      "9bf7653e45139403c20a63c49509c35aa6f11915745359d3f58e91f1fbdd2ff1",
-      "c57ca2f62ed626373aedb6bfbe200e70ff06328d07f99d847912804dfcf9dc50"
+      "af646d82dccc62c019beabe0c6e044cfce90323ebced66cc716d40f3878f1b90",
+      "d1d689e8d132786cb9089323b71891b6c189fd5a0c2726a14874afa05cfb9164",
+      "cef0f77165869ad306461a01c8e1c53dc91ba4b0e84759c8fbb562cd911a5b2f",
+      "8c4793793d82236d565e7881f8094c0346dbdb34e66fd69f25515f77f36d338e",
+      "85f5a5d87b76852a7615852a8759b81612728b7315e196c4bce82a1bc0e8f9ff",
+      "30d70d0e64b8d39301cfab19790dcd4a02ae43e0922ce2de799517a5cdb85276",
+      "5cbf833ae9694dba0f4740a51ade28650573335c15c6d7cea1c7a7cf3bef9055",
+      "54446ccc00fd602fbe21cdc51f0a85af7e6e5a15f396dfcf2698d284fc4515b1",
+      "8f17d1d2c95f51f188c123e9b7b35b5e37aaa0f1361d545ed28e7f0c66a15d48"
     ]
   },
-  "sha256": "a0f1fd08b7b8bbb6872303c67bee9f9cbd69c64453546904c6033ddc838cf501",
+  "sha256": "59d1711b122aa6a51652f36cbfe3675a74f7e81ce5cb1b7fa29eae789f8aae2f",
   "forceUpdate": false,
-  "updateNotes": "界面改全屏米白扁平排版；屏幕翻译中文原位盖住英文点屏幕消失；面对面实时自动识别方向；语音更准更连贯。设置不丢。",
+  "updateNotes": "底部导航首页娱乐电视我的中间绿圆译字；娱乐听歌相声评书广播加彩票机选；电视应用内直接播央视台湾台；屏幕翻译原位覆盖点屏幕消失；面对面实时自动识别。设置不丢。",
   "apkUrls": []
 }
