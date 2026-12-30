@@ -1,20 +1,20 @@
 {
   "app": "JinKuaiJi",
-  "versionCode": 79,
-  "versionName": "79.0",
-  "updateNotes": "腾讯云手写识别接入，我的里填密钥编号和密钥保存，账不丢。",
+  "versionCode": 80,
+  "versionName": "80.0",
+  "updateNotes": "修腾讯云识别解析：按坐标对表格列，客户日期货品件数单价归位，账不丢。",
   "apkUrl": "",
   "apkChunks": {
-    "dir": "kuaiji-chunks-v79",
+    "dir": "kuaiji-chunks-v80",
     "count": 1,
     "chunkSize": 500000,
-    "total": 236016,
-    "size": 177010,
+    "total": 241476,
+    "size": 181106,
     "chunkSha256": [
-      "31e2219e1860a0e981d891f4520127ffd37e928226dfeddab19170944a3a96a7"
+      "97576cd9cde505b0f99cfa5893cc39226a6568f59499426e526ef1c61bb0abf8"
     ]
   },
-  "sha256": "9e3c66effb1ba9ea5cef6ccb26f81a9ea349fd35c3148ead0c352d2df185039c",
+  "sha256": "99a8070cd4704af434de4ad0c3c12c0fd0f6ff54426270685b76d1b2e16dea3b",
   "forceUpdate": false,
   "apkUrls": []
 }
