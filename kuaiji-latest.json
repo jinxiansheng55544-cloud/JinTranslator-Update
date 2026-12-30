@@ -1,20 +1,20 @@
 {
   "app": "JinKuaiJi",
-  "versionCode": 80,
-  "versionName": "80.0",
-  "updateNotes": "修腾讯云识别解析：按坐标对表格列，客户日期货品件数单价归位，账不丢。",
+  "versionCode": 81,
+  "versionName": "81.0",
+  "updateNotes": "修货品名下拉三角点了没反应，点开可选历史货品；微信收款监听加强，账不丢。",
   "apkUrl": "",
   "apkChunks": {
-    "dir": "kuaiji-chunks-v80",
+    "dir": "kuaiji-chunks-v81",
     "count": 1,
     "chunkSize": 500000,
     "total": 241476,
     "size": 181106,
     "chunkSha256": [
-      "97576cd9cde505b0f99cfa5893cc39226a6568f59499426e526ef1c61bb0abf8"
+      "4998589f1c795945290bf287455ec6a4bd99bd33a3b91839a8967b40caec33d7"
     ]
   },
-  "sha256": "99a8070cd4704af434de4ad0c3c12c0fd0f6ff54426270685b76d1b2e16dea3b",
+  "sha256": "7ec6ac5daf5e62fff5b7a604d13a2c8154f3ff21fde17ec212e2720fd9d7dbe6",
   "forceUpdate": false,
   "apkUrls": []
 }
