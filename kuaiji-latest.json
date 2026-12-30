@@ -1,20 +1,20 @@
 {
   "app": "JinKuaiJi",
-  "versionCode": 78,
-  "versionName": "78.0",
-  "updateNotes": "印刷字签收第一联不当客户货品，拿不准自动云端看图，云端回传更快，账不丢。",
+  "versionCode": 79,
+  "versionName": "79.0",
+  "updateNotes": "腾讯云手写识别接入，我的里填密钥编号和密钥保存，账不丢。",
   "apkUrl": "",
   "apkChunks": {
-    "dir": "kuaiji-chunks-v78",
+    "dir": "kuaiji-chunks-v79",
     "count": 1,
     "chunkSize": 500000,
     "total": 236016,
     "size": 177010,
     "chunkSha256": [
-      "310027bc3fc1baca7685649b8aed90adfa7147c025f2526ea1bdffe0bb8e3aa6"
+      "31e2219e1860a0e981d891f4520127ffd37e928226dfeddab19170944a3a96a7"
     ]
   },
-  "sha256": "bf043b0434c3c1c9d8e083ae40e6d7c6d7d7d30079e5191ae3dcc8a9bfb2ba3f",
+  "sha256": "9e3c66effb1ba9ea5cef6ccb26f81a9ea349fd35c3148ead0c352d2df185039c",
   "forceUpdate": false,
   "apkUrls": []
 }
