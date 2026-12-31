@@ -1,17 +1,17 @@
 {
   "app": "JinKuaiJi",
-  "versionCode": 102,
-  "versionName": "102.0",
-  "updateNotes": "划掉后台继续识别，识别中点核对提示请稍候，自己发红包转账记支出。账不丢，模型不用重下",
+  "versionCode": 103,
+  "versionName": "103.0",
+  "updateNotes": "微信领取金额自动带上不用手填。账不丢，模型不用重下",
   "apkUrl": "",
   "apkChunks": {
-    "dir": "kuaiji-chunks-v102",
+    "dir": "kuaiji-chunks-v103",
     "count": 21,
     "chunkSize": 500000,
     "total": 10039240,
     "size": 7529428,
     "chunkSha256": [
-      "7d130a902d3e167e4e3676009e1c6ce1d0fd67d15a84842c01778e3751be5940",
+      "976b7c84299b0a396bf1357295918f482899d474696289394d0c7943e11fcd15",
       "44b396558c4ba2e9d270dbaa195de14723a8c1e3d54cedc87f6712b81972b6d4",
       "9a7017801692230dfbaf47a136008b8adec328bf755fed7b6186ea28fe914981",
       "52c7dd4ec1242cbd907a56ab7285903f4b4c47e361f843add4f7f339af4c2757",
@@ -31,11 +31,11 @@
       "e78d873e92d913508b75e0a43337034e1d642e0f9167d9a1ffe19e787ef18c14",
       "efda4fc5ad935b835423015ca53fd3fce3f68358d6f392d07c34896ca5420d6c",
       "e0d3bc53dcf44d8e5de3896c7376e64440f95a77673b4ba1b3d1bf6bc68f08b8",
-      "81f31ee5ecf6fbcc6ef7f89def922993995bd22e6b307e124ac3e483d9530881"
+      "07c42c513c16ec613dd81118f9ee1f16cffdc3f87bb925dc6360b1685fd6d2ce"
     ]
   },
-  "sha256": "079991a714d8bfb1fa9d713531c073c3c20f9069596e46043e25774b6b02159b",
+  "sha256": "c7c81834478be95861c2db054449a08fb302ce1200ebb5fe778413350da10be0",
   "forceUpdate": false,
   "apkUrls": [],
-  "publishedAt": "2026-12-31T13:34:18+08:00"
+  "publishedAt": "2026-12-31T13:49:11+08:00"
 }
