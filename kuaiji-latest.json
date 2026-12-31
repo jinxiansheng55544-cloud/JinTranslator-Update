@@ -1,17 +1,17 @@
 {
   "app": "JinKuaiJi",
-  "versionCode": 97,
-  "versionName": "97.0",
-  "updateNotes": "识别不丢：切走或退出后台继续识别，下次打开待核对审核；裁空白提速；微信红包转账金额自动带上、监听断了自动重连。账不丢，模型不用重下",
+  "versionCode": 98,
+  "versionName": "98.0",
+  "updateNotes": "上一张识别中也能继续拍照上传，多张排队识别不丢；绿色条字完整在框内。账不丢，模型不用重下",
   "apkUrl": "",
   "apkChunks": {
-    "dir": "kuaiji-chunks-v97",
+    "dir": "kuaiji-chunks-v98",
     "count": 21,
     "chunkSize": 500000,
     "total": 10033776,
     "size": 7525332,
     "chunkSha256": [
-      "ec159d97b9f2189e49f7c2fd09ff4e099fd9d9690f920ffa657bed63d5007bad",
+      "37df3cb85daf5654ca45c13b0d106294f44e570e37b16789f16ec34e8150c2b4",
       "254590783a5dc77afbc731ad948129b2a40a8049f3162b04490f663094e55c38",
       "83ae33e138ad3217a1168904df83cb3c741b6f6d8696176b642a7a4a3b756c16",
       "594a0e7636c87e54287d4cec24b1eda9d3f0cae6b560c49021201e8973784d8d",
@@ -31,11 +31,11 @@
       "e1ac35bb70d6da3de87dd16fd8c2cff5cd327bd13abccce17d26c89c601a63a9",
       "7e378e76e7d35ef4144cae6fdd733a9cc294dc3f0ebd924404cbb9d70bf5e26d",
       "cc2212a6af4b3c981737114af66b184b6991c0a7f733e576e4762d47a99a7c67",
-      "e3fd2fd98946e3cc534cb043257c36bf2a9333fad06db9a652533e7a33c10a7a"
+      "f6ac493bacec81af52edab186329f16f95d0bb30274871f0912e031435350aa9"
     ]
   },
-  "sha256": "44826e5730590c718c084bbb9d65688e6762a17cdfc55ffa4d5686b193819c92",
+  "sha256": "acaaba916b4c5828f9a37bc26a99db0a38e08d7ebec701cc3fa39903b7745fc9",
   "forceUpdate": false,
   "apkUrls": [],
-  "publishedAt": "2026-12-31T12:16:52+08:00"
+  "publishedAt": "2026-12-31T12:32:06+08:00"
 }
