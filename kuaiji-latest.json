@@ -1,17 +1,17 @@
 {
   "app": "JinKuaiJi",
-  "versionCode": 109,
-  "versionName": "109.0",
-  "updateNotes": "首页查明细新排版照示意图 眼睛藏数据 今日送货今日收款 打开先见账。账不丢 模型不用重下",
+  "versionCode": 110,
+  "versionName": "110.0",
+  "updateNotes": "修同步通道换新通道账自动同步 首页标语上挪一屏看全。账不丢 模型不用重下",
   "apkUrl": "",
   "apkChunks": {
-    "dir": "kuaiji-chunks-v109",
+    "dir": "kuaiji-chunks-v110",
     "count": 21,
     "chunkSize": 500000,
     "total": 10050160,
     "size": 7537620,
     "chunkSha256": [
-      "e9c194799a5836a65f58d99e13c51698544c47bf495892ae9d6c0c732362bec8",
+      "f70e3c2e635d0c8959619ce47869f85ec57c0f44ee5ebfe0af7c602db1f4f351",
       "b3890b8deb113060b99043403ddde2805cf7cb15d12b7223364443087b029342",
       "7dc5b2baae4628a2d1f1ccf7d44a6cd64f355e53248289dcda4c4f52db7f15ed",
       "f94c6634fe1f531bb3bdd11899263a7238d3356eacf931f2a6b602405345342c",
@@ -31,11 +31,11 @@
       "880276e6cc9ad893610ef271c2fa263fdc944ca1e080d27fee483f3447022898",
       "eacdf68da000caa36f8848fb4043908bf02d54955a3c0ea474eb9d02a46a8f8e",
       "09aa5a5033fd9bc596dc7f39788ca7d78c31b0409c1dc35d6dd146fc65659848",
-      "d91523130295b67eb40007822fb7ea1e0dd7df2151fef2f6da9f690297c403ea"
+      "862b061305395c4cb89845566396018433e7d92d2b98e70808a5017a1e5c1ce3"
     ]
   },
-  "sha256": "20c32c4fca07148330f84185c46f29df1b256a6351a2c849ebe1cd9f8687a156",
+  "sha256": "e9664ae7971a31ec69645e92615c9fc60e61628d618102f68ae31874f3e2abb7",
   "forceUpdate": false,
   "apkUrls": [],
-  "publishedAt": "2026-12-31T18:01:09+08:00"
+  "publishedAt": "2026-12-31T18:33:51+08:00"
 }
