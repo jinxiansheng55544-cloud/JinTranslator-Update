@@ -1,17 +1,17 @@
 {
   "app": "JinKuaiJi",
-  "versionCode": 107,
-  "versionName": "107.0",
-  "updateNotes": "首页浅绿卡总货款大字 称呼可自己填完整。账不丢 模型不用重下",
+  "versionCode": 108,
+  "versionName": "108.0",
+  "updateNotes": "打开先见账不显空账 首页加眼睛藏数据 查明细加今日送货和今日收入。账不丢 模型不用重下",
   "apkUrl": "",
   "apkChunks": {
-    "dir": "kuaiji-chunks-v107",
+    "dir": "kuaiji-chunks-v108",
     "count": 21,
     "chunkSize": 500000,
     "total": 10044700,
     "size": 7533524,
     "chunkSha256": [
-      "1ddf4ddcbe7565e317c8f40d1e215a2caa1cd69824c33c0f52987191c494c80a",
+      "d9b8d690453957a2df969236aebdaaf159d188bbce71cef443220d608b0399b4",
       "ab427f4d266dcab773c50b4be8f2f948aa484820e0c5055e23079caaf6bddca2",
       "7eca97bbd1638e7b07ca865ca7d9e702edd4e6e30151e271bd3f2a899a98c541",
       "81d9346684c49c49f9deb3c9e1c4ca4362995489d38f41f91bf92a19ed7f348b",
@@ -31,11 +31,11 @@
       "b01d10e9eadfe64660ed857e72a84c0aeec05b4a685b5982ee0e18aafd66ade8",
       "87869cfbbfd49f48b946020c1865cb1a9710fc3a0d5f9576a017f27e19332a0f",
       "5fee5e60e265969ee514f130150a165c67001fa19f4692d7c6907d95142dab6e",
-      "d40e15d630a1ade017d33427df3a2917ce789370fe82a82246bc97a4637f2509"
+      "6ec36013644c72d7297353ad2576071fdf10d9d7242112aec0d65a81dfe68a81"
     ]
   },
-  "sha256": "7f1106ba748e0399b40d39d46974c7d5525bae92113d6c3e03c722a317c4db7f",
+  "sha256": "78a29cbf1cf54db41080b3b198301544520ae569e69d57935b40a0520f59ccc2",
   "forceUpdate": false,
   "apkUrls": [],
-  "publishedAt": "2026-12-31T14:43:24+08:00"
+  "publishedAt": "2026-12-31T17:51:35+08:00"
 }
