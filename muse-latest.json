@@ -1,32 +1,33 @@
 {
   "app": "JinTranslatorMuse",
-  "versionCode": 45,
-  "versionName": "45.0",
+  "versionCode": 46,
+  "versionName": "46.0",
+  "updateNotes": "换微软翻译通道少失败；语言锁定、中文视频跳过不乱翻；准确率修复；故障记录隐私。设置不丢。",
   "apkUrl": "",
   "apkChunks": {
-    "dir": "apk-chunks-v45",
+    "dir": "apk-chunks-v46",
     "count": 13,
     "chunkSize": 1000000,
     "total": 12287944,
     "size": 9215956,
     "chunkSha256": [
-      "500927a9de21711535be9081f072383fafdc1a4dd39a3516dc027ab750379c8d",
-      "cab1eb23d78df1df600e945c8d19e57c750faff1ee327f8d33a46045a8a7e8b3",
-      "cd1cdc0cb826116974079ca42f7e359e29374a9566fd61bc02371f9d5517aebd",
-      "c3e1dcfc6ca6bdb72a99b17e449aa260e197fa062618083f1f13b8b5fcc9feff",
-      "6d73cc94efe6ea4a1c08ecd6f6d1f73cbb78644ce8fbd7e3fee2a8764796da0a",
-      "e34a696ca520d94b13b82bd53c761babd0a6164a2bdb6ad690574a22cf942e03",
-      "5254d6ef08c2b23ecb6bb6b52b684d73d80f4d47432d1438c49680068cdcd17a",
-      "61d3018ddb2b19eeebd3f5b5db7dbeba84249b9e4eb180e374760e2aa874f176",
-      "e39347f1547ff939f1f6796365b44ed0ba159e57d8b0e1e1934235ca773e0598",
-      "137e6bdc156e9ef8435e0e7b1572b95ee557df428445ec12d13daaa89d3e1f6c",
-      "f1e131b787e8eaa6493462e43698e891a1fe8b79e303f746188f422a7f874171",
-      "da6e242c47ecf42f69f8400784936c8151609aacb350ee09ce316957a3caaa0f",
-      "c942e93d391dcd67b74fcbd5af6264d865af3536910bd191e4e9b176aa26c5eb"
+      "10d5fccf529da16114234a6a983160c470f18d6321bb2df8e78b501576425736",
+      "70aefdc3dbbcd78cccf83a7fd4dd8233c63cf7cd3b1f7c4756e30dcb7311430f",
+      "cc54ee3fcd04d97b8fec41c8f2185657cca0ae11c38dd8946f47a2782c11e0cf",
+      "6aa623cb8748070f6d9f3cae4090f4fd67d388b36e90a14ea3c21cc57b1e2883",
+      "754d2c29964628de80bcbaa5729c24305761c7004d68b255dda0d54f11ee629f",
+      "2b871d98882d876f9161cd118a439462f76419d120c106acfc95599eb580680d",
+      "101b3a149d3c1e0c0050b27d3b6a3781b3ef8e6a151c1b0d47e25ea6d1fa2355",
+      "e8b2dcc6e4759e6a2a94eb39679170155bf7d5db5c79b31a2f74180246d49c37",
+      "a219ac3bd0f8979bc280b40b4f3524d571dfad3207711baf96f1003c02f0fd81",
+      "cf3322331dd0776dcd8696aca52966705367a2f021228f6a15ebdb155be101b7",
+      "9e535efab57811bf227278f83b2ad6f93e021fdee21c57cb8f4e2ab562577453",
+      "99c1c9a1fd4453d3430b0d84ae9eb10653da2c070cdb2ec04d22892deed27b81",
+      "7d70eae4fdca0c1eb3ca57593cd97b96e1ac17f86161574ecd94d1ed558c3713"
     ]
   },
-  "sha256": "1d216ac12af7486bed8e20d87f3df500c58fcf3656538d5fb127eb4623186df1",
+  "sha256": "972c19f9ca91a41294c11e0d3f1c91739f590cbcedbc3899ef3d4da3aa10d1a6",
   "forceUpdate": false,
-  "updateNotes": "修视频声音忽大忽小，翻译期间持续压低视频句间不恢复；碎片合并整句播报、预取下一句，少断断续续；故障记录一键复制保留。设置不丢。",
-  "apkUrls": []
+  "apkUrls": [],
+  "publishedAt": "2026-12-31T12:16:52+08:00"
 }
