@@ -1,17 +1,17 @@
 {
   "app": "JinKuaiJi",
-  "versionCode": 99,
-  "versionName": "99.0",
-  "updateNotes": "照片点一次自适应放大，再点一次恢复原大小，不用右上角叉；导出可按月、按年、全部导出；首页顶部问候天气预报，名字在我的里面自己填。账不丢，模型不用重下",
+  "versionCode": 100,
+  "versionName": "100.0",
+  "updateNotes": "点顶部名字就可以填字，默认老板；不用单独填写名字卡。账不丢，模型不用重下",
   "apkUrl": "",
   "apkChunks": {
-    "dir": "kuaiji-chunks-v99",
+    "dir": "kuaiji-chunks-v100",
     "count": 21,
     "chunkSize": 500000,
     "total": 10033776,
     "size": 7525332,
     "chunkSha256": [
-      "7f0426f339a57a3b8ea069306746ca5f57ad2263b19172bac3af7c2f17a0a8cc",
+      "25cfcd35c728b0dcc063d86c6f2d9957e986b344b09a15a36896457f249eeafd",
       "254590783a5dc77afbc731ad948129b2a40a8049f3162b04490f663094e55c38",
       "83ae33e138ad3217a1168904df83cb3c741b6f6d8696176b642a7a4a3b756c16",
       "594a0e7636c87e54287d4cec24b1eda9d3f0cae6b560c49021201e8973784d8d",
@@ -31,11 +31,11 @@
       "e1ac35bb70d6da3de87dd16fd8c2cff5cd327bd13abccce17d26c89c601a63a9",
       "7e378e76e7d35ef4144cae6fdd733a9cc294dc3f0ebd924404cbb9d70bf5e26d",
       "cc2212a6af4b3c981737114af66b184b6991c0a7f733e576e4762d47a99a7c67",
-      "f144a2fe9758f9460ae70277b15d45ad07c53239fba810d8a947701e00bd6c79"
+      "6120372cd9aebe93743d9855cedbfd4d9434e6bb3e0641e1cc30c94376fc64f8"
     ]
   },
-  "sha256": "ee3d2e3e7624a12c42e034306d70250238c0e958f087c8068f1deab7293ed67a",
+  "sha256": "9622824c9afb47d04af92979f68795cada3359dbb3d725a60a4a5c91ec1988a7",
   "forceUpdate": false,
   "apkUrls": [],
-  "publishedAt": "2026-12-31T12:48:46+08:00"
+  "publishedAt": "2026-12-31T12:57:31+08:00"
 }
