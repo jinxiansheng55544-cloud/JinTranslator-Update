@@ -1,17 +1,17 @@
 {
   "app": "JinKuaiJi",
-  "versionCode": 111,
-  "versionName": "111.0",
-  "updateNotes": "统计明细货品件数单价金额居中对齐 首页大字上挪一屏看全。账不丢 模型不用重下",
+  "versionCode": 112,
+  "versionName": "112.0",
+  "updateNotes": "所有界面数据居中对齐 统计明细表头数字居中 首页大字上挪。账不丢 模型不用重下",
   "apkUrl": "",
   "apkChunks": {
-    "dir": "kuaiji-chunks-v111",
+    "dir": "kuaiji-chunks-v112",
     "count": 21,
     "chunkSize": 500000,
     "total": 10050160,
     "size": 7537620,
     "chunkSha256": [
-      "5f62ccbbb0bd4c62513a68c72de9c1790e2d0ddbc0b6ec74d2142fad02c58574",
+      "b95f9fac73238ae264231bed65b8190b505950e2d66bc98ab3aacfb527f88056",
       "b3890b8deb113060b99043403ddde2805cf7cb15d12b7223364443087b029342",
       "7dc5b2baae4628a2d1f1ccf7d44a6cd64f355e53248289dcda4c4f52db7f15ed",
       "f94c6634fe1f531bb3bdd11899263a7238d3356eacf931f2a6b602405345342c",
@@ -31,11 +31,11 @@
       "880276e6cc9ad893610ef271c2fa263fdc944ca1e080d27fee483f3447022898",
       "eacdf68da000caa36f8848fb4043908bf02d54955a3c0ea474eb9d02a46a8f8e",
       "09aa5a5033fd9bc596dc7f39788ca7d78c31b0409c1dc35d6dd146fc65659848",
-      "4c231462af557732a098313b28cc6d5398fe27f2a8ad4e75dfbbdb6c2f040de7"
+      "5bb75a03d6d26365e40d7e34b76205e7db518e4937d28ec97a8ae0ff978b82b3"
     ]
   },
-  "sha256": "5d3e8d5aaa32d62072053282807aaea98951b1b5c9dfc3dec7dba3aec6b84554",
+  "sha256": "e0d98cb67a5fd5a97163eaa2627106df5c5efff3d2c491c7b62281de3076b512",
   "forceUpdate": false,
   "apkUrls": [],
-  "publishedAt": "2026-12-31T18:45:37+08:00"
+  "publishedAt": "2026-12-31T18:49:37+08:00"
 }
