@@ -1,25 +1,25 @@
 {
   "app": "JinKuaiJi",
-  "versionCode": 125,
-  "versionName": "125.0",
-  "updateNotes": "查明细搜索和按时间搜合并成一个框，选客户搜货品选时间结果马上显示在眼前，账不丢模型不用重下",
+  "versionCode": 126,
+  "versionName": "126.0",
+  "updateNotes": "年终总结真全屏铺满整屏，打开藏状态栏，关掉恢复，账不丢模型不用重下",
   "apkUrl": "",
   "apkChunks": {
-    "dir": "kuaiji-chunks-v125",
+    "dir": "kuaiji-chunks-v126",
     "count": 28,
     "chunkSize": 500000,
     "total": 13852032,
     "size": 10389023,
     "chunkSha256": [
-      "48266913b2ee8350fa746413f0693b6bb0fdb97518de9664b4a4ff8e1bd1bc03",
-      "94c5daa1445cc266a7fd6373a4b3d29bc1df76866b4c1fadd773795864051efe",
-      "7ca94b06be60d5f4b6bc380055532a7480415c88cc870ff769b157f7222c4e09",
-      "929c7249ef88021d11b72eedc4dfb407be4b87a22dd5b4a7a28479d6572a14ac",
-      "f5b4c04fb337a7c92842d4d1dec5dbaaa31b5f054da33e6f3eb9275da8f2ce4d",
-      "e04e56134e0d9ec9bb8c7fefe634e5fe704c9da4d396747653c34531f66b5ba4",
-      "f97ee95edb3b06573120f5843e5bf54905db68e929374c5f1e8568dc977b5587",
-      "e95f64f8064bfad6c58836e94177e8169f4bdcf322eac716c25e2952e09d08a9",
-      "4a7cf6bb4c542b912a83e57403d23f2405025c6c2bcdc2cb63c848611c9e8357",
+      "6e0d52403aa8b22661ccff9d9827a0839cce926b899f23f6a78750dfde6e7d77",
+      "c5ebd0ce25c00d0216666bb2fb260d6d0824eb22cc8aafc27f0f627ad8dfe42d",
+      "d42cb9ab5648fbfeb708cb602542c702a6e1fe97ddfcbfc00d6a5889d30d945b",
+      "4c97c67e7115132086508beefbb3fe3210e8cd9ab11af76713ae08e737e24226",
+      "92e64a7fdc2f78573e106caab0b6b34c628ce25ffad0b8c3ac9d56ba507fb7f9",
+      "58bbe0e12131114a475bd3a566a4e36bf3922c230a4b6b1287e1dcaf44cdd15f",
+      "ca8b8e850999a57487d1afe945dbd2e6768bdc8d19f8b1045bf753c925dbb708",
+      "8e3e28152b087bc261146c3043ec4409fa8d8310efb8fcfa9b6555f0113e0b8c",
+      "ca4cf31e8869dda58f56cdec735393dcdb20762b572f2210f35306dd631961f0",
       "b0d0a7a1adaddbdec9762f4750b60b5f1d638f9d9e7ea534f4079ee496ac422c",
       "f6a84389a2fb04a74391d63cafbec52b237bfa6854e0fe56f18141fa1bf70176",
       "114ce67b95addea3974bfc3cea09a81bee829cfa9f2393b3c46051b0a02a3f7f",
@@ -38,11 +38,11 @@
       "614131db6e4430123f1c6bec12a7e33919aa76d7a4315332c1371a7fd2969ec4",
       "56fe5bbc03152eb92734c402615a5929cf90fc92cb8328a696250c08485cfec9",
       "2b8c1a31c86b46f94b55ccff95a003f58a2695b9886d3d725f8a630d15b12034",
-      "854f6f8547a0c7be6f52ea78ed661cf789c5eb2d04a9b006d0239a07591e7e2e"
+      "1086c06c2ee1d3033bfe195547bfd14958a5142a872f02c72a45ee01260b5833"
     ]
   },
-  "sha256": "ada6eac502c65404ce501d6c455989d86fa9993f2c4646c1ab1600bc5ac702b4",
+  "sha256": "8b336a442731b584e749efe79117697b856b0f6e714b3a35b237d83b6c602ad0",
   "forceUpdate": false,
   "apkUrls": [],
-  "publishedAt": "2027-01-01T00:26:19.108897+08:00"
+  "publishedAt": "2027-01-01T00:33:38.249650+08:00"
 }
