@@ -1,19 +1,19 @@
 {
   "app": "JinKuaiJi",
-  "versionCode": 115,
-  "versionName": "115.0",
-  "updateNotes": "查明细加按时间搜，年终总结淡绿卡片左右滑动翻页。账不丢 模型不用重下",
+  "versionCode": 116,
+  "versionName": "116.0",
+  "updateNotes": "年终总结只看当年，每页加暖心话，左右滑动翻页修好。账不丢 模型不用重下",
   "apkUrl": "",
   "apkChunks": {
-    "dir": "kuaiji-chunks-v115",
+    "dir": "kuaiji-chunks-v116",
     "count": 23,
     "chunkSize": 500000,
     "total": 11016908,
     "size": 8262679,
     "chunkSha256": [
-      "bcf1ecfb5392e4c9d3a666a577a0fe6100b1ab4aa0d724cbb419aa22430e311e",
-      "aaa30c9b6e5addd377387b402eca4b1ce2f3cd61df521cfdfa9b814be699adfd",
-      "0ad320619ebc5e83d51bc9567e7d59b7e8911565547c352da1b5e6e907ab190a",
+      "4d9d3999d1d039fddedc379260def478fffc49d0669863ee1015a7b17a4b84f3",
+      "ed7521f767db1bc1363bc33625b17c20755df02b839f48b7b303c198d1b5e6d4",
+      "390cedba7500a91e6df9cebe03c3021d33b11b32a26ee8d4b70f12e08f85eda7",
       "241f5f338da1f71ab83b935166110560f2adbec5f092f9eaecd677e8c9b4dc80",
       "cba8f77ffd0e469e72199c8de4851605645c0edb0442d3fe28c29e4f9e1a49d6",
       "e1412ecab1e413d71ad94b481e66887f11b46ab8b00957dfde0d2eb245f6e59f",
@@ -33,11 +33,11 @@
       "66ba47c2972513f6909b53608dcbd480870377267fbcfd53f339ec6259b77df8",
       "e0c2ce0bd0a6edf2820ecf1eea6ba0ba60da8d28ccbdcbc09d0ecbcec2da9695",
       "93cc57961a67063f16fbe5d3fd11d52e051ea1e7ad83e94369893ae229d84dfd",
-      "705a2b4e1aa51435a7c64e16a4ada528c7c67ea0ef7a152ced6dbcefbe5562b4"
+      "b289ec4e48d3fa9100bbabce65beafcdb3a1acf99c7fbcf2d4b2d2552eea24d6"
     ]
   },
-  "sha256": "4bb9ef07d232148940ba0cb6085826245ca09d46ad584a9e1be7b1a8740f64b8",
+  "sha256": "55810490fba8f78919c98d04713d4cb16fd914d014be34952d958f9359a99060",
   "forceUpdate": false,
   "apkUrls": [],
-  "publishedAt": "2026-12-31T22:24:21+08:00"
+  "publishedAt": "2026-12-31T22:34:37+08:00"
 }
