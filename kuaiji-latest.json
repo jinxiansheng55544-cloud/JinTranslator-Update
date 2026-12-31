@@ -1,19 +1,19 @@
 {
   "app": "JinKuaiJi",
-  "versionCode": 116,
-  "versionName": "116.0",
-  "updateNotes": "年终总结只看当年暖心话行书咖啡暖背景滑动翻页修好。账不丢 模型不用重下",
+  "versionCode": 117,
+  "versionName": "117.0",
+  "updateNotes": "年终总结第六页换新话行书显示滑动翻页修好。账不丢 模型不用重下",
   "apkUrl": "",
   "apkChunks": {
-    "dir": "kuaiji-chunks-v116",
+    "dir": "kuaiji-chunks-v117",
     "count": 23,
     "chunkSize": 500000,
     "total": 11066060,
     "size": 8299543,
     "chunkSha256": [
-      "e93a653992c6ddabfdc66943581867ab19a112934898b1b4a37b2442d14b5d29",
-      "85ba2cb6ff7d92a3a309477e0a134d53b274028a98aa06223cbb49d5dcfcf00d",
-      "caa67542d8572ea6c9e8d6135c3a2bb9dc46a334a96362e3d0708ed4f10f91d8",
+      "f5ca4b284157f7ebcced833e3d23959102db1658b0ef174f5e2f32a3545bf75b",
+      "e6ee4efb4eb00bd75205cb8ac19333314f6c0ded1d4d34b3d26d81a5c898aff9",
+      "b01f57f5e403c574300166f0236daa5af4982877611afab2e0338fa93cc62967",
       "bf2891ef41c1345bf8da1d0966b442e079182e4dd419ef31955a09d3a324f20d",
       "9f14b06bfc25dc83d0cbe8d487581a560562c047c9b9e12bb1344608b0cb9aa3",
       "391fd75606e702c13a7abe31fcaaa45b5e0b192d4c343424d2aa333e1f7f1e44",
@@ -33,11 +33,11 @@
       "c065374d2a1bdc2142565737c657b8fb41c437046b45c526916f045213e03433",
       "20d94a39a83427663a06902bef3e3c292a9b1e4206d2894065f47fc77d62f45d",
       "7f98cb58c1db3619b2310ba25ff821c932ec86f75619e8f3f074587de640bb5d",
-      "9f0f86eb175c626934bfaf81f877ccbf260d5edf8c2caab925fbafeac77427fc"
+      "0ec1634b948dfe21d89c599c96350cd828f41219cbe567d6414dd26f051bf94f"
     ]
   },
-  "sha256": "bd2dc78fc98d0458f92c001ff7ac27283e3c18189cfdc39d23fe22529ae14a15",
+  "sha256": "a9d6be98b66f34d7c7c5f7406da0f32f15bce788299978857c0098a4aeaf3bb8",
   "forceUpdate": false,
   "apkUrls": [],
-  "publishedAt": "2026-12-31T22:51:02+08:00"
+  "publishedAt": "2026-12-31T22:55:25+08:00"
 }
