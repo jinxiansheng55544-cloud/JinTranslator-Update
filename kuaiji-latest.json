@@ -1,17 +1,17 @@
 {
   "app": "JinKuaiJi",
-  "versionCode": 105,
-  "versionName": "105.0",
-  "updateNotes": "微信状态显示改准 打开补扫通知栏 金额没给可手填。账不丢 模型不用重下",
+  "versionCode": 106,
+  "versionName": "106.0",
+  "updateNotes": "统计页按年看账 默认今年 总收款改好。账不丢 模型不用重下",
   "apkUrl": "",
   "apkChunks": {
-    "dir": "kuaiji-chunks-v105",
+    "dir": "kuaiji-chunks-v106",
     "count": 21,
     "chunkSize": 500000,
     "total": 10044700,
     "size": 7533524,
     "chunkSha256": [
-      "0b22a382092ae0072edc69a1c4730e6b039f701cc281812419bfe6cb2275e92b",
+      "7dd1a9b3c111e3cab363da35981766ec4f5898d998c65b145033d3503a12b9ab",
       "ab427f4d266dcab773c50b4be8f2f948aa484820e0c5055e23079caaf6bddca2",
       "7eca97bbd1638e7b07ca865ca7d9e702edd4e6e30151e271bd3f2a899a98c541",
       "81d9346684c49c49f9deb3c9e1c4ca4362995489d38f41f91bf92a19ed7f348b",
@@ -31,11 +31,11 @@
       "b01d10e9eadfe64660ed857e72a84c0aeec05b4a685b5982ee0e18aafd66ade8",
       "87869cfbbfd49f48b946020c1865cb1a9710fc3a0d5f9576a017f27e19332a0f",
       "5fee5e60e265969ee514f130150a165c67001fa19f4692d7c6907d95142dab6e",
-      "61a075267db83dff18654ce0aed1c20decbbc76fed0a81e5f7c40d460e7c657a"
+      "6622fe085e4d63f8781e5682ee5753cfe5a4d429bbb5711fc866656500fef62f"
     ]
   },
-  "sha256": "66c2280921d168eedda0249fa65b443e3d3b8f813f2f8ef10ee9b192814ce42b",
+  "sha256": "5661865f814c5cc610d2bd023d0985a808bb367fc9a1efdc9e7acf90d6a105a6",
   "forceUpdate": false,
   "apkUrls": [],
-  "publishedAt": "2026-12-31T14:08:50+08:00"
+  "publishedAt": "2026-12-31T14:21:49+08:00"
 }
