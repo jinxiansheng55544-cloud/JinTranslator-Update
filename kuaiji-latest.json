@@ -1,25 +1,25 @@
 {
   "app": "JinKuaiJi",
-  "versionCode": 146,
-  "versionName": "146.0",
-  "updateNotes": "多人同账生成邀请码一个框，点开选只能看或能操作，立即同步在下面，账不丢模型不用重下",
+  "versionCode": 147,
+  "versionName": "147.0",
+  "updateNotes": "邀请码选哪个哪个深绿生成按钮深绿，全应用选择选中深绿未选浅色，账不丢模型不用重下",
   "apkUrl": "",
   "apkChunks": {
-    "dir": "kuaiji-chunks-v146",
+    "dir": "kuaiji-chunks-v147",
     "count": 28,
     "chunkSize": 500000,
     "total": 13895724,
     "size": 10421791,
     "chunkSha256": [
-      "711f4d3fc137f6ec22a2ea8020c26661cb784831cd7017c10025e131ee7cb380",
-      "5d184b9bd3d0259c8f4fa7aeb608643936886be07ac0b3af32285b16aa5902de",
-      "b7491da5b7eb4d1f3c187e49150a1ac9e701cf23a404c9201eac951550b414d0",
-      "8297fe33ffe916f659508a3c3afc31bcec44bffe8ecdf96706a45e5e7cc53c88",
-      "3f292e6e86aec7fe6258a563c27f454d57b19987a15ca1a1627b0b6c3936d91b",
-      "f705c14f5d72759d327513caebe22aa60b14347e15308c9819972677e97200cb",
-      "4ba244ecf7ec6719dad3c6ffb071ca7ed16c207236de998740dd8b6e0c2e65dd",
-      "1abfd36766e48d062d432acefef50f00422ebe1e67150f0d4a7f5f775395c384",
-      "ecea390f715a52122f9ad0c287d493b124aa4a3402ee004d03c61b369abcea21",
+      "30dba43ddb23f8cf5b36912d875dd54eb743585f2e6fa26d9d38157d1d753317",
+      "5ca540b724bd662e2698cc12dc00e7d03ca756dd2ecc903127118dac0483879c",
+      "85bbde57dfda695c98242ce127d7f3c022f4b1de6dfd971b21bb8e253d5cf769",
+      "b6cdc65ff3dcb1f88836a7371fb8f46a58671fec010c4f8f7466a16892df0637",
+      "bac1c43c875532b29f0f65af3ba2793890aba7a0219727ed401ea789c25f31fd",
+      "6b09fc4b6d1842144f4765003d2862f7df8052107163eb8f99475eb803aa667d",
+      "f12e4c25ab39e73fe5a89367ae9202d459e80b14a020f86e8ba3b61b339e73c1",
+      "0f915f367f066479eef03cf256cddb53d14ffbb72b20ab61b5104782a2f2764c",
+      "f252f1259d2877e23c434c87217b7f26a00d5c85281d1370baeef736c7d8a2e6",
       "f33300591aa4fae5d6c585e5af04475c4c808485b8ebcc8975884ab7f6be6fe7",
       "6bbf0b04710a90d1ba175a140ecfd944c7c18e5b4c7dd7dece16446217a5ca86",
       "846217ed728d600888f04d276dc2c9880cdc75177c016813a18bcd80fd948196",
@@ -38,11 +38,11 @@
       "648f2fc66d66ba3033a3ae179383b5ec394c7e5d1c63daa34f57a0c67043597a",
       "361b97e9c02b77d24e51e2563944c4b3975f0e2342e360190c13ae98c1982c1f",
       "e5170d69874e285f2e5e565df08ce0a848e6337d4bb003f525469857a5b1a322",
-      "e54204433c7bca25bbed3ce14aecbe3156d93df5960bd88845ba9c09fa980232"
+      "bfc820f027c38f2c173624fdb94b110fb66e6f3fffac8a97c5d059f8d3d9e7f8"
     ]
   },
-  "sha256": "fb0e4f0391dbef2d19019bdb329fa16cf4f3b68db569197e077bdef6d10e06ea",
+  "sha256": "b8d20e6f0661e8b20b2ba94366e9282fe6f4a30474983a1f6cc2793bef8a0a16",
   "forceUpdate": false,
   "apkUrls": [],
-  "publishedAt": "2027-01-01T17:30:35.000483+08:00"
+  "publishedAt": "2027-01-01T17:46:30.003494+08:00"
 }
