@@ -1,33 +1,33 @@
 {
   "app": "JinTranslatorMuse",
-  "versionCode": 47,
-  "versionName": "47.0",
-  "updateNotes": "娱乐页取消彩票机选。广播电视翻译不变，设置不丢。",
+  "versionCode": 48,
+  "versionName": "48.0",
+  "updateNotes": "翻译提速：短句快速播报不等攒句，翻译通道并行竞速失败自动重试提示，小圆点状态气泡，打开就有状态，音量更稳。设置不丢。",
   "apkUrl": "",
   "apkChunks": {
-    "dir": "apk-chunks-v47",
+    "dir": "apk-chunks-v48",
     "count": 13,
     "chunkSize": 1000000,
     "total": 12293404,
     "size": 9220052,
     "chunkSha256": [
-      "5fb50c8044fa9a57958c7fc7a970efd484ebefcaac43e63a5843f1950c8f0e44",
-      "151c5aeb735d5213525b9490c08b95895ec951573658ba54bcb11181812d5d83",
-      "305af270c440c6f5ab5cbc24cf19aec56337104a79a72d188b131f1a05603f10",
-      "e90e9c6c23789c21285d9c04c225ddaf4c6cb35c8974e88244f8f1897efc0a0d",
-      "d8b7d1f17f978abbaa3f3d88f8ea04b3b960ab1527628348b54537fb9327a9aa",
-      "dddd8fc59ade55b5d1820c98e8dd66b9b9d6feb46cbf132656d0455cd79dad5f",
-      "c1f29e137b680d5ed82329396b98523e2be0b57bd39cf8cb852715200636d64a",
-      "4036a83e9fc77a48fc2d1b4c0c6ef2a26f4fa160316533b5cbbfe05f4851b253",
-      "c42d76579149dede01ceb38f2bd9d5c44ef7d3611c34071eea039f3672ebdf73",
-      "fe6660d35187891ab6aee97bfc44dc1ab28ef6afe23577caa7bb95bdd2bf7611",
-      "8d9c3c64c0b77f7a0166e0acca1fb7775f2844f75e0f5d214069c3ba5b20f110",
-      "3169d7c10827c6c3ff1b58b260a5d3d1e1eb9f3b3c06d3f8e3a8aec2ef139234",
-      "b9bdc8d72ad47c94a88696b32a70524d4a0569d4f3104ff89651483260aa2bc5"
+      "11924e172755615f0b77bd42e40d354820000b60e5665cac115a0289d9b508c6",
+      "13acb8a0aad1932147f80fa095e0d3ec88e324a0551ec381bcfcbbb9b6d064a4",
+      "9d6aa45f96d97bc3fd11c62e51a7a2ec02a912d513b91e8b75e53a9cab8c7a95",
+      "ab1611d33cb12f9150ae2fbabae172f81132d298d04b98c62ff495f262981f39",
+      "aaeb88940aa10e3511a0389989c57b06d98d3d87f78b49f911d7b6654721ecb6",
+      "7ab521b1fe36e2bbc3bdd69f8a3edf33eade528e776598324ed062d49f3f26a3",
+      "c4ef8773f03b42605694839d8c60aafdf865aae355ff12da810d960078b22f6d",
+      "8dfe5c550916b52cc99c705bca1745383b57b030e4aeeb998a5bafc7efd83a92",
+      "91752666436c9262725318e3d9597cc93d456d61705d6ea686815659af1bb1e8",
+      "879421a47bd6ef69db5ae9bc3bc8ce4fe7898e3e4e272f25b3b5eb762b372ca5",
+      "c20110f8f333c13d2da8c0070cbceb00552a28a9e24d20a0c5598195c6f35aa2",
+      "73341d76de392a824984c5564f6f8604a8cd325cf7ffddb92477b46ea3531bd7",
+      "2d69bde96068f873d40607b29046fe3e7f3683faffec92452e80f3afc45c2a7f"
     ]
   },
-  "sha256": "b57f2a933248c54dbaa2cd9098740f8c2660ae3958054cc5a880082dee8627da",
+  "sha256": "9e861984831702316f39ba2603c57a4620fbe6f56f4df744f67ba082cacf1d49",
   "forceUpdate": false,
   "apkUrls": [],
-  "publishedAt": "2026-12-31T12:35:07+08:00"
+  "publishedAt": "2027-01-01T11:27:51+08:00"
 }
