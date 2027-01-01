@@ -1,26 +1,26 @@
 {
   "app": "JinKuaiJi",
-  "versionCode": 142,
-  "versionName": "142.0",
-  "updateNotes": "名单只在右边框区点小三角才出，日历不自动消失，金额备注不被键盘挡，微信监听断连修复，邀请码能选只能看或能操作，账不丢模型不用重下",
+  "versionCode": 143,
+  "versionName": "143.0",
+  "updateNotes": "首页隐藏星号和元对齐居中，星号在元字腰间，账不丢模型不用重下",
   "apkUrl": "",
-  "sha256": "53ccd92a37cd49793ca3b791ca8af0ca19af0ddb1683a7c824e0aecf223c39b1",
+  "sha256": "444f19bab957c4367b5e4e233b69196c04faec5dc4740f1851772cf07e7f82f7",
   "apkChunks": {
-    "dir": "kuaiji-chunks-v142",
+    "dir": "kuaiji-chunks-v143",
     "count": 28,
     "chunkSize": 500000,
     "total": 13890260,
     "size": 10417695,
     "chunkSha256": [
-      "c8562da5d995c1fe2c267ba36a10e0467da0efc7ce08da8c7b3eb25268e8a07e",
-      "ea4266a4e1af270f43b6bfb81bf3fb14a5f9f1498eabc4f4907b6d97a610784a",
-      "35ce79bb3e5f34c1db189eb78a56445c5fa40d9eddc2cd929873b0c895cb1d3f",
-      "406e21c4d14a5d0868ecd795f25b68ebedf84f8645034c6e29f2bf62db306c53",
-      "3224eb83c43be3114118aa91e80cc9a4fe38e5da990f2ac87032fbd64d47ffe6",
-      "3460c8dec3f5b16248a739e336e142d40c5e902169e6e9e0916c035ffa4fc2bd",
-      "e284883e301ca9e6c0351c3d895302294b6ffe6b0696eb22fc6e74abce5316e6",
-      "753dc09d3742ee3ffdb20db6f1ae4bfb50d0f92277b6aa7ec8f72d311cc6069f",
-      "40c328cfa8a68129e3caf0e4ea0281e1c05617b3faf971a530b34e880d7f5767",
+      "f26d463da3c5ba643ddce61523396e54f313b609de10f53b8a3b2a4b8a7cc145",
+      "20618798fd14f299c34f29d88228d33a6c4d525864e78e7d4aba5ccc8d1a3929",
+      "6ed3f120e03a9dcea7968f0e8e9d64d4769f8b46772fa402cad980cbc77f22df",
+      "c5801de342b65c5e281af3f662e4b11ea678d9c37391ff46307129f20e6502ae",
+      "808468d09dbdc6b5fdda0956889acfc3f7fd40be8eee233d0a1f993359034ba0",
+      "01790c2e49d6fa748f695936723112dc7c3f9cd620b1010484243e0b2d6fc3d9",
+      "3529ff1dab9657b4e7d9c674cfe6c2c54d9752ca8fe2edec348ebf6c89def224",
+      "17a78aab02256d639ca09c7071bf07f4a4ff53f2cb6067ef1068499df2da91d6",
+      "0f4324ea07d8ee3fba5ac088470d984901807fe555a3b34d7e2ef28f245cea9a",
       "a26885adaa4433536fc4aeece532eeb0c3a38dad347c121d3221130b2296a748",
       "0f7e4e1ee16c84ee5ff2daba6f00e659f39fb2b79c78fdcd7b574a31e2c47086",
       "8d36db7cf358a074ac2be157fa64f15483faf43f5e61f9785cd62c40031cea50",
@@ -39,7 +39,7 @@
       "44ba2b713fd1c274fdf7d76c371c16aa4223cab68d4924a007fc354dfa8b2394",
       "965493c05218b2fbf6c5ea49d4184f815c36980f0d76db698add15dedaabe334",
       "277dababeaac08affef684f3b8e43f3f3b544e9b747f3f2ce48b82b387254048",
-      "b47be3619d467fdf14d213467dfb1d78946d4abdd9b9f375fa772675d1ba7b4a"
+      "6171b33eb3ded23c8a678d0a21fd0956ba4c8f28dabaac3237c943e1235a57d2"
     ]
   }
 }
