@@ -1,17 +1,17 @@
 {
   "app": "JinKuaiJi",
-  "versionCode": 134,
-  "versionName": "134.0",
-  "updateNotes": "修微信自动记账设置里找不到金会计，账不丢模型不用重下",
+  "versionCode": 135,
+  "versionName": "135.0",
+  "updateNotes": "修新闻横滑白屏，正文只上下滑，账不丢模型不用重下",
   "apkUrl": "",
   "apkChunks": {
-    "dir": "kuaiji-chunks-v134",
+    "dir": "kuaiji-chunks-v135",
     "count": 28,
     "chunkSize": 500000,
     "total": 13879340,
     "size": 10409503,
     "chunkSha256": [
-      "078e0c6a51798432742d37957d1484e6de49fbe9a75b3e177e3c83518e2b18b9",
+      "e2ba0a369f8455da6a5a2734bf24d71f37555a9a64ca9c631eb1090c3a819d7a",
       "0aa55ab7cc82e1258f722844b45d5baec90e64b5b18df42b8828d008a7869aef",
       "8cc67240b93fa4917e36c84483ecd647227a9c790ab9ad75583ae1be8c6ea409",
       "848294c0d06ef526cdc03d8cfbfbf64229beebdb52baaa5a40681f5900c9c330",
@@ -19,7 +19,7 @@
       "335f5fd6a766edd491a143ef41d0e894d94b6cac82bd7273acf34efa459703e0",
       "1275d4c5ed8f880a697f888536574c6367c78fbb1d1c994bacf30753387b2051",
       "93ffdd5c6b3cce28363c029d4de0617567b19ebb5aac569b2a0b3b98b59c4524",
-      "adc7a2eaf46dcd096b776cd2ce88644a4878180887ee3159010cc85d721c35fe",
+      "77230216e6d8cb7d6ccd809b8706a3099be80374893bf43b417a637f4fe3a9de",
       "704df2b3c0d532bf4497acadc8776170501ebc6a4cad526ce744e1f6eaaee9aa",
       "b09b7d1e067b7e7ed69ca29ae1a28fc6e11953d110f494e91ccf942c73bbeaf4",
       "7e79f70506087d8b10457fb20053a7be11af13b5b71689d7938fc718a8884c49",
@@ -38,11 +38,11 @@
       "f94954a869158a2b6b74cb5fbb7bba5524a5f348924e55f356baa27abcc5c0b7",
       "f4f1c802393bfc879e5868c8a9077c698fb82cb194a98e350772f0e5a89d71ca",
       "bf8f74a59daac7ce2987deca0a2a3d9dd1d4f4801c629e8da7b6db40bf921b0f",
-      "dc4014d8e7b8d0e5fb351fd9c5e94c54f1804dc1479f1122b85809b8a604ed48"
+      "f863a2f170bf6e694058742ec242ca0d2b60c8cf919c57fb8e4497f24f34e7af"
     ]
   },
-  "sha256": "cb117dc2c8b0bb9df92c5e2d041564f501b2502096753c25da1de2bf54adc582",
+  "sha256": "2ba377bf8a818ec197efcceb01ff6fdb5a2b6f3703c7f99ffe828421522ab9bb",
   "forceUpdate": false,
   "apkUrls": [],
-  "publishedAt": "2027-01-01T13:56:05.211226+08:00"
+  "publishedAt": "2027-01-01T14:04:04.582755+08:00"
 }
