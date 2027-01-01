@@ -1,25 +1,25 @@
 {
   "app": "JinKuaiJi",
-  "versionCode": 144,
-  "versionName": "144.0",
-  "updateNotes": "修打字键盘跳没和选日期日历跳没，客户名框完整露键盘上，选完名单马上消失，账不丢模型不用重下",
+  "versionCode": 145,
+  "versionName": "145.0",
+  "updateNotes": "打字时底部五键隐藏键盘收起恢复，客户货品名单右侧竖行不重叠，账不丢模型不用重下",
   "apkUrl": "",
   "apkChunks": {
-    "dir": "kuaiji-chunks-v144",
+    "dir": "kuaiji-chunks-v145",
     "count": 28,
     "chunkSize": 500000,
     "total": 13895724,
     "size": 10421791,
     "chunkSha256": [
-      "536ac24b61365db5ff6da7707f64087df15770806b2c9a2902aaff40d392e601",
-      "36a514ae0d5da7decd4eec418faefb85bf87d3f212d1b48619ad3ba5f31d51f9",
-      "c0ba43fda6091d1b918a4a1429b2dc8705746595014ca03a6d622cfed91916b8",
-      "44c4beb10956bd7886fcf79514695388d109a92c96c1ac7e7761dc54ffc24b1f",
-      "29ac14b8599c5f3963798f5479c1c9863338c81dd2b6ba1c2d17d0471329c39d",
-      "a4df0c0a86988bfd961531a5a03cbcefb26055e61591c3b5e8ee48aa4969aa89",
-      "b332ece32611b42d38177606b18404978a4fb68036c318a3e39ba3481ae59da1",
-      "1a483eef67dc400d8fdecad57a5a37e90356f9a71dea1298971b951b3b47aedc",
-      "0faf1581391178b739adecdd92955ae00a39a5cc6f81654ef27c9155caf3af9a",
+      "7897fe0baaaafbe40fa6c96f1e8ba32c010a13695db20cb564822700b425d505",
+      "b4a9984ac25873720dacaef473131af26b4d40cb5b7a6840fbe80c4d0a2f2c35",
+      "6052a506122705761846299b0cb97c96a50ea9b2cf550ef2b5af6b44fc57329d",
+      "b87a136637d2664fcd2c5d10563f3514829e718356022899091503ce60459bc0",
+      "6c1a3a063f05582e4ef2d8b70d60e19505e53edbdcfad3fea8d4a2b5bae7a410",
+      "73e23b52be3bb518b1ec338790aabf9a479909336daef0ec5a7f1b037ead4b41",
+      "ef39680124afee23890e924538bd4b8164e58e2db9881bdad8fc667af95ddad8",
+      "526d88db1c997da8e9b20f4c8c3b310840baf8ffb16d46f2e063292f8a533379",
+      "d9125407b3296c1a371926e2473894e89d5a56449ccb9b17ffcdfbf5518e67a2",
       "f33300591aa4fae5d6c585e5af04475c4c808485b8ebcc8975884ab7f6be6fe7",
       "6bbf0b04710a90d1ba175a140ecfd944c7c18e5b4c7dd7dece16446217a5ca86",
       "846217ed728d600888f04d276dc2c9880cdc75177c016813a18bcd80fd948196",
@@ -38,11 +38,11 @@
       "648f2fc66d66ba3033a3ae179383b5ec394c7e5d1c63daa34f57a0c67043597a",
       "361b97e9c02b77d24e51e2563944c4b3975f0e2342e360190c13ae98c1982c1f",
       "e5170d69874e285f2e5e565df08ce0a848e6337d4bb003f525469857a5b1a322",
-      "d3fc2b62569ad61961023f1d622aca865ea1c73dc890963ccfae0d5193acaab9"
+      "50f286b2e047839d429bac49d03c683fcbeb8c369e454ef00276ed362ea5a974"
     ]
   },
-  "sha256": "de6a07d4aaf3f5b814d53a9795218c5f714789e0f31a510c38eaa41b139908ab",
+  "sha256": "bedc1ff9fcfab26a3a4a724594abf9b0e7e4d6c3a7431e0dad3b1ac1d90e495d",
   "forceUpdate": false,
   "apkUrls": [],
-  "publishedAt": "2027-01-01T16:49:26.184132+08:00"
+  "publishedAt": "2027-01-01T17:09:37.727359+08:00"
 }
