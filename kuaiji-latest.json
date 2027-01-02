@@ -1,25 +1,25 @@
 {
   "app": "JinKuaiJi",
-  "versionCode": 177,
-  "versionName": "1.77",
-  "updateNotes": "彩票五注定下来不满意再点换一组账不丢模型不用重下",
+  "versionCode": 178,
+  "versionName": "1.78",
+  "updateNotes": "邀请码失效对方账清空成员显示同账成员彩票显示下期开奖时间账不丢模型不用重下",
   "apkUrl": "",
   "apkChunks": {
-    "dir": "kuaiji-chunks-v177",
+    "dir": "kuaiji-chunks-v178",
     "count": 28,
     "chunkSize": 500000,
     "total": 13945080,
     "size": 10458810,
     "chunkSha256": [
-      "502184d47c54d60356f2a920d4befa2d1075780c7b5ec76ac971a19b3669ff3c",
-      "e62b2665021243444bea10f8ae8ed66594423d4f45e2065929dee4a7a828b1e8",
-      "f927ba8bd0953e0f617f51a4a9c079f64d22182fe4925f79e1a9a3ca76611943",
-      "3be1e9e83c68e82749e21c04b634f3a5f97e6818a6b733ec77216138de2d95db",
-      "18f0ceee8610e48f303f69b876f9894ddeece72ba911ee292a75897188c75eec",
-      "a24fd1cbe0b917bb36815955d9e46f99afbb9a5a1bccb340fd7212b2b23bb9f8",
-      "7ecaadaca0adad58895472400f259a29b470649c6cbdd31eea2874fb52e425af",
-      "7e7dfcc29e60b13ebecb6ac0c8291a85473feb1a65d43805e0da7a46120ff525",
-      "96000f5ba41c8286e27d6a86e526319e70b8468a6b10d76a95fbcd4ec858ed97",
+      "04eaa48389f6265f1c729699564a3e9c89884e295f7d1445d69ee3511574112a",
+      "34b5c39db00d7acec8e9767988c5912d2bfb8406c07802e0161c06dbb8be1fde",
+      "866303ae29b2a1e16f553d8dcd02312735cfd26447d2d99fb4eb080a3caec754",
+      "c67dd0d28eac9edcfed680395e69fdd350ad2763d1132ee8d96c976794c56f16",
+      "07907ca0eae444fb0e4725c07b0d436b0be03e8db01d10f1519d3f88fd04a726",
+      "8c017eeae979a90721966179bec91b65406400dba2c49f94b25d581cb9bc8f6f",
+      "06590b3f09226b3704e890d98209557ae16433eaecdcb9b8bd3ddf001c1d5eca",
+      "ca873f6c2710275e10d10223b765e8f6ca56eca6b902b174190c354f33c9f000",
+      "9d2b4f373692faadff64b2fd86e5449d437587af02e050b923295ea1a8660b10",
       "c2d1b07eaa99a2666dd873498a2e4e8967f1b9de4ae9d61a621b523728dd1305",
       "5f52f723e2676210e171ccb9f79578eec5d216fd123744b7ccbca4659397c1c8",
       "56f63d6aa449dc73cb599b95584c64e4eb846c83e0dab8bc944f5a5cf3aef135",
@@ -38,11 +38,11 @@
       "e4e2b5ef03c867ac00bb2a8a4ce6bf53a925b831832a3b1ba79e676eb922a505",
       "b2155d1628bd671f61fcb74bf2861437f2f43849bda183ac2644e8cc879fefaf",
       "7cf13d588f55102d1030c66905c3349361c1dfd81dddbefa253e214793e5cf6c",
-      "c6ca972ab58369aa4a8f0bbde42601ebbde5e5169f6a22423299feed3be9aca2"
+      "995ffe7ee67501bdd04cd05a50a69da362dc4c7d4c24242ece755907d787f567"
     ]
   },
-  "sha256": "8ed81f6ee66f205d6360eec3daa9d3d54e6b5d406c54aac5e1a678bd6829964f",
+  "sha256": "0239c68526844314138494103be93142e9fd4841452338b0efdd04af9c043a27",
   "forceUpdate": false,
   "apkUrls": [],
-  "publishedAt": "2027-01-02T13:16:24.108243+08:00"
+  "publishedAt": "2027-01-02T15:16:25.222941+08:00"
 }
