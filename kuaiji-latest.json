@@ -1,25 +1,25 @@
 {
   "app": "JinKuaiJi",
-  "versionCode": 162,
-  "versionName": "162.0",
-  "updateNotes": "电台两列小片新加中广新闻台首页签名下移读屏记发红包转账支出账不丢模型不用重下",
+  "versionCode": 163,
+  "versionName": "163.0",
+  "updateNotes": "多人同账收成一行点开才出按钮读屏说明删掉账不丢模型不用重下",
   "apkUrl": "",
   "apkChunks": {
-    "dir": "kuaiji-chunks-v162",
+    "dir": "kuaiji-chunks-v163",
     "count": 28,
     "chunkSize": 500000,
     "total": 13917776,
     "size": 10438330,
     "chunkSha256": [
-      "9de4cd5a2fc76a647a1dd9a46f5cfc5027c1a06affe5ebdfe9515532b002d0d3",
-      "4f823f4ee3244c43f7eed025feb54e433bdf60226a48060ad4b2c2b41efc6350",
-      "bcc68676d2980e64ea94de2b081fcd3c393a4760884ab65cf5a9fd576c9f8c00",
-      "d484e2024bd0ed35e9aa6682b15b5fe13a165e798b99de24538bb8adcc7e6c96",
-      "cc3f67c86d6c111d9f063827311205b204e6ace85030a6ea375e89747ab758af",
-      "2963382b5f8099fe981b9bf1d7717090f3a8c25ff7c8e5f0e6ab6c8f4908cc47",
-      "50d0d71f2676b79f45c4ec30160d03cab42cd4df4b5f65d2b9fa37baa52bd7a9",
-      "61ed7b796919c446ceaed978dce9bde875d2113663bd67d0bf26bf79c37c7bab",
-      "9ac3c21a0f9385b0b01c4b5fdd1e53153f8fa3f213ce2ba8ffd8adff7b6869b5",
+      "82643890a67b7a982e1a8c3960191575c8419256cbf4664f10d8fe1bd6fdac70",
+      "abcb6c787d4f1bb8717b2117e2f2a2056ee4cf066d10187c907119abaa6d607b",
+      "f8b5735ef71544064efa78b0bcf2df227058a1373c5762e82a87be4388c90547",
+      "3319c6272379cd745f5a95fccf8b45f25e915199ff6183fb10b630ecefd5f97b",
+      "bd819e290a9df757d9e2637887bba3a18bc392902304a130caf5cfc787e82712",
+      "99a14bfedfc094abf5978c97ddccea6979dfae7bd52a51c08468968d1fcd4b52",
+      "7325bf0e2361bfaac06ce2343cdc1eaa484010e0bb266d93e8619dad92ab81c5",
+      "599106ff20b933eabfeb93590a9e1cb68c46e9ed61069d5a8dca13af128ecf90",
+      "e547f951e86360ae6f8ebeda85898588b4842951a1a1a9d326d815243b6d2814",
       "5c059b1d26883a107375447172b55263eea4522eaea01a10f01f270c74ae4974",
       "cc1b34bec004b882dbd056c017340aac455d9d0417388e8c340a13c9c78cf19d",
       "b7285ec67eedbb2f61dd0ea49da09d7981b8bba7952976bc97f7785c10df2d07",
@@ -38,11 +38,11 @@
       "4373d71461f94840ff73e83adac926251593a3eea9a8dd15f947cf1c4bc208d3",
       "7d1e0096a161073c3727a5a6324d49cf752271e1f334d77941cd2511da30d95d",
       "8ae4a532a9e9347e41338b9dee778f00d7847318fe6ff5e00513eb66c14208b9",
-      "c953877d2a74efeb4c3fdd3d1fe442a38ba59515899df0f00e4fdfce8fe8a04f"
+      "29f0b266fe8ce722fb3fe72522b23e244300a39166f5fb7747ec515c981d3404"
     ]
   },
-  "sha256": "040b0fe74791f462175f2b1a38152636cae4afdefd212492f7fc543c1638d47e",
+  "sha256": "9c42ae74b405ad2423ce7db723b62340932a9be9d9c6a3af66b1f52759d6227e",
   "forceUpdate": false,
   "apkUrls": [],
-  "publishedAt": "2027-01-02T08:08:19.160245+08:00"
+  "publishedAt": "2027-01-02T08:17:33.365693+08:00"
 }
