@@ -1,25 +1,25 @@
 {
   "app": "JinKuaiJi",
-  "versionCode": 180,
-  "versionName": "1.80",
-  "updateNotes": "一人一个邀请码停用只失效他一个人账不丢模型不用重下",
+  "versionCode": 181,
+  "versionName": "1.81",
+  "updateNotes": "货品名单只出该客户录过的备注×或0不计价账不丢模型不用重下",
   "apkUrl": "",
   "apkChunks": {
-    "dir": "kuaiji-chunks-v180",
+    "dir": "kuaiji-chunks-v181",
     "count": 28,
     "chunkSize": 500000,
     "total": 13956004,
     "size": 10467002,
     "chunkSha256": [
-      "221cde5eee946a28cb4310ff7640b128aebc6b64c49010db8814f2034a23c6de",
-      "5dc77c2aa780a517d6dade6ca10ab3d3ac7799226b40899e533bd6f68d75fd4b",
-      "98527cc32abf9224d411cade8afaaa512d6bb7dfa17b468f3a0ef8a7a48b18b5",
-      "bfce7e7c64ee5ac7d84f653d761d26c56dd297474c739426100d3faae6e2e476",
-      "c463be7d8ef2f05a9b4ae3ff651c350a3f6e6b3e7675d4b9de87c78aeddb1287",
-      "b0250a4896194df037b6c53d2fed8e4065b05453c87bcc08c5b0ed983e57d132",
-      "0bb9cd2f17f22f827252b71f94b14519589fbdabd424a9ce5af02b19ecd62be5",
-      "634c7c6fb1a0e3aab9f9caa52de914c4bb0169f647350c926cf63fbe9d2d42db",
-      "f03876da221a89467d54c3d7fc0044f86014521b853d618a085b5c63b06d6947",
+      "7216c9d850507a61c3d4ff0a5213d7b59a230d9741dba02104db828b85a36fa4",
+      "119ffd56c9292f58ed3b460df6bd20ded0dc3429fd09331dd2b2b7b0f252c0e9",
+      "fa46c9585fe1341ce7a4c67117deaad1f30277bafa5e305630bb671f6c8ca9cb",
+      "7dafcb5eaaf8d6cf8fe1fcf4d962e44a8a692a623f076c967c96bcb739d295d3",
+      "da8737e8cfd4e6ff950400db97d8426f10c8347a95b54c452e1224ea71bc658b",
+      "f7238a14f5ca12ccb2b4e96e5b595834c722112f8a890602398533408c803130",
+      "cb15237d26fc5a38849d74badda7450b34840ee12bf441bc92ef4ec025ce65aa",
+      "dd852a076ec2cad6974a2b6572477e6e44900ef4d97c232fe3d6a99c89a3d4a4",
+      "94a15db67d751ba1bb371ab99f41fbef6c20f4c44ebe188a8761d8e6fb4c8550",
       "db5d8881023e3f6bba3c9a8b85762c44de85ecf27f4616b366f7e68b4cc1981c",
       "5286fae7459eec05eb46c23d6cb253ed372059b4b49921240654fa20de24ea07",
       "8fae92d87f6a20ca8fbf59ae4ca50895fad73c5601db4933cc45cad9ea1c4175",
@@ -38,11 +38,11 @@
       "a71ddf610f767610c4999629ac663ad01c8e6d4eb213fefa4d929ce87a06ef5f",
       "a0eae6312a83111135d9e43ec4f8192a1261899317ec2bcc0f6c7a5c8c034991",
       "10d95c09d38805c0a7c7ad75dccf09d7e17a40da45e33b6fc1e2679732c84236",
-      "e23be5fa4ea6d5873429037930538c796385bdc7bc752970838a0a1f7c069178"
+      "78f7813b40dfbc9d080647af7f7bfba4ae9492f0ffdd2241c7a36a0660efd1e4"
     ]
   },
-  "sha256": "14e27f4f8b719088f76bc99942a9a36ac817e5ed640b641cee1f81f919fc3a61",
+  "sha256": "7ed492b4a9dec270ba16329b9aef8be1e6d65b058a61a41bc7ac87745abf44e0",
   "forceUpdate": false,
   "apkUrls": [],
-  "publishedAt": "2027-01-02T15:37:25.895382+08:00"
+  "publishedAt": "2027-01-02T16:26:53.150586+08:00"
 }
