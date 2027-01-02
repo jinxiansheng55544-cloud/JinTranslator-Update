@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>金会计下载</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: sans-serif; background: #f4f8f4; color: #1c3a24; text-align: center; padding: 40px 20px; }
+  h1 { font-size: 44px; color: #b8860b; letter-spacing: 6px; margin-bottom: 10px; }
+  .sub { font-size: 18px; color: #4a6b52; margin-bottom: 8px; }
+  .ver { font-size: 20px; font-weight: bold; margin-bottom: 30px; }
+  button { display: block; width: 100%; max-width: 420px; margin: 0 auto; padding: 20px 10px;
+           font-size: 24px; font-weight: bold; color: #fff; background: #1e7a3c;
+           border: none; border-radius: 16px; cursor: pointer; }
+  button:disabled { background: #9db8a4; }
+  .bar-wrap { width: 100%; max-width: 420px; height: 18px; margin: 24px auto 10px;
+              background: #dde8dd; border-radius: 9px; overflow: hidden; display: none; }
+  .bar { height: 100%; width: 0%; background: #1e7a3c; transition: width .3s; }
+  .status { font-size: 18px; min-height: 28px; margin-bottom: 26px; }
+  .tips { font-size: 17px; line-height: 1.9; color: #35543e; }
+</style>
+</head>
+<body>
+<h1>金会计</h1>
+<div class="sub">发货单记账 · 对账统计</div>
+<div class="ver" id="ver">最新版</div>
+<button id="btn" onclick="start()">点这里下载安装包</button>
+<div class="bar-wrap" id="barWrap"><div class="bar" id="bar"></div></div>
+<div class="status" id="status"></div>
+<div class="tips">
+  微信里打开的，先点右上角三个点<br>
+  选「在浏览器打开」，再点上面按钮<br>
+  下载完点安装包就能安装<br>
+  提示允许安装未知应用时点允许
+</div>
+<script>
+var BASES = [
+  'https://jsd.onmicrosoft.cn/gh/jinxiansheng55544-cloud/JinTranslator-Update@main/',
+  'https://gh-proxy.com/https://raw.githubusercontent.com/jinxiansheng55544-cloud/JinTranslator-Update/main/',
+  'https://gh-proxy.org/https://raw.githubusercontent.com/jinxiansheng55544-cloud/JinTranslator-Update/main/',
+  'https://cdn.statically.io/gh/jinxiansheng55544-cloud/JinTranslator-Update/main/',
+  'https://raw.githubusercontent.com/jinxiansheng55544-cloud/JinTranslator-Update/main/'
+];
+var latest = null, busy = false;
+function setStatus(t) { document.getElementById('status').textContent = t; }
+function fetchTimeout(url, ms) {
+  return new Promise(function (resolve, reject) {
+    var done = false;
+    var timer = setTimeout(function () { if (!done) { done = true; reject(new Error('timeout')); } }, ms);
+    fetch(url).then(function (r) {
+      if (!r.ok) throw new Error('http ' + r.status);
+      return r.text();
+    }).then(function (t) {
+      if (!done) { done = true; clearTimeout(timer); resolve(t); }
+    }).catch(function (e) {
+      if (!done) { done = true; clearTimeout(timer); reject(e); }
+    });
+  });
+}
+function loadLatest() {
+  var jobs = BASES.map(function (b) {
+    return fetchTimeout(b + 'kuaiji-latest.json', 15000).then(function (t) { return JSON.parse(t); });
+  });
+  return Promise.allSettled(jobs).then(function (rs) {
+    var best = null;
+    rs.forEach(function (r) {
+      if (r.status === 'fulfilled' && r.value && r.value.apkChunks) {
+        if (!best || r.value.versionCode > best.versionCode) best = r.value;
+      }
+    });
+    if (!best) throw new Error('no latest');
+    latest = best;
+    document.getElementById('ver').textContent = '最新版 ' + best.versionName;
+    return best;
+  });
+}
+loadLatest().catch(function () { setStatus('网络慢，点按钮再试'); });
+
+function fetchChunk(dir, i) {
+  var name = dir + '/part-' + (i < 10 ? '0' + i : '' + i);
+  var order = BASES.map(function (_, k) { return BASES[(i + k) % BASES.length]; });
+  function attempt(k) {
+    if (k >= order.length) return Promise.reject(new Error('chunk ' + i));
+    return fetchTimeout(order[k] + name, 30000).then(function (t) {
+      t = t.replace(/\s+/g, '');
+      if (!t) throw new Error('empty');
+      return t;
+    }).catch(function () { return attempt(k + 1); });
+  }
+  return attempt(0);
+}
+function sha256Hex(buf) {
+  if (!window.crypto || !crypto.subtle) return Promise.resolve('');
+  return crypto.subtle.digest('SHA-256', buf).then(function (h) {
+    return Array.from(new Uint8Array(h)).map(function (b) {
+      return b.toString(16).padStart(2, '0');
+    }).join('');
+  }).catch(function () { return ''; });
+}
+function start() {
+  if (busy) return;
+  busy = true;
+  var btn = document.getElementById('btn');
+  btn.disabled = true;
+  btn.textContent = '正在下载…';
+  document.getElementById('barWrap').style.display = 'block';
+  var ready = latest ? Promise.resolve(latest) : loadLatest();
+  ready.then(function (info) {
+    var dir = info.apkChunks.dir, count = info.apkChunks.count;
+    var parts = new Array(count), doneCount = 0, next = 0;
+    function worker() {
+      if (next >= count) return Promise.resolve();
+      var i = next++;
+      return fetchChunk(dir, i).then(function (t) {
+        parts[i] = t;
+        doneCount++;
+        var pct = Math.round(doneCount * 100 / count);
+        document.getElementById('bar').style.width = pct + '%';
+        setStatus('正在下载 ' + pct + '%');
+        return worker();
+      });
+    }
+    var workers = [];
+    for (var w = 0; w < 6; w++) workers.push(worker());
+    return Promise.all(workers).then(function () { return info; }).then(function () {
+      setStatus('下载好了，正在拼安装包…');
+      var b64 = parts.join('');
+      var bin = atob(b64);
+      var bytes = new Uint8Array(bin.length);
+      for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      if (info.apkChunks.size && bytes.length !== info.apkChunks.size) {
+        throw new Error('size mismatch');
+      }
+      return sha256Hex(bytes.buffer).then(function (hex) {
+        if (hex && info.sha256 && hex !== info.sha256) throw new Error('sha mismatch');
+        var blob = new Blob([bytes], { type: 'application/vnd.android.package-archive' });
+        var a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = '金会计.apk';
+        document.body.appendChild(a);
+        a.click();
+        setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 4000);
+        document.getElementById('bar').style.width = '100%';
+        setStatus('下载完成，点安装包安装');
+        btn.disabled = false;
+        btn.textContent = '再下载一次';
+        busy = false;
+      });
+    });
+  }).catch(function () {
+    setStatus('下载没成功，换个网络再点一次');
+    btn.disabled = false;
+    btn.textContent = '点这里下载安装包';
+    busy = false;
+  });
+}
+</script>
+</body>
+</html>
